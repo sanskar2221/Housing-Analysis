@@ -1,0 +1,1201 @@
+listing_id,city,locality,property_type,area_sqft,bedrooms,property_age_years,furnishing,amenity_level,price_inr,price_per_sqft_inr,price_band
+HP0001,Mumbai,Thane,Apartment,2102,4,0,Unfurnished,Standard,29040000,13815,Above ₹2Cr
+HP0002,Bengaluru,HSR Layout,Villa,717,2,22,Unfurnished,Basic,6900000,9623,₹50L–₹1Cr
+HP0003,Mumbai,Borivali,Apartment,1180,4,17,Unfurnished,Standard,17290000,14653,₹1Cr–₹2Cr
+HP0004,Pune,Kharadi,Apartment,656,1,1,Semi-furnished,Premium,7130000,10869,₹50L–₹1Cr
+HP0005,Delhi NCR,Noida Sector 62,Apartment,823,2,21,Furnished,Standard,7910000,9611,₹50L–₹1Cr
+HP0006,Chennai,Anna Nagar,Apartment,885,2,0,Furnished,Basic,8800000,9944,₹50L–₹1Cr
+HP0007,Mumbai,Navi Mumbai,Apartment,706,1,14,Semi-furnished,Premium,9900000,14023,₹50L–₹1Cr
+HP0008,Mumbai,Borivali,Builder Floor,708,1,12,Semi-furnished,Premium,10960000,15480,₹1Cr–₹2Cr
+HP0009,Delhi NCR,Gurugram Sector 56,Apartment,1089,1,13,Unfurnished,Standard,10700000,9826,₹1Cr–₹2Cr
+HP0010,Hyderabad,Gachibowli,Builder Floor,639,2,24,Semi-furnished,Basic,3780000,5915,Under ₹50L
+HP0011,Bengaluru,HSR Layout,Builder Floor,1504,3,24,Unfurnished,Standard,14020000,9322,₹1Cr–₹2Cr
+HP0012,Chennai,OMR,Apartment,765,3,7,Furnished,Basic,5550000,7255,₹50L–₹1Cr
+HP0013,Pune,Wagholi,Apartment,2330,5,15,Semi-furnished,Standard,15540000,6670,₹1Cr–₹2Cr
+HP0014,Mumbai,Borivali,Apartment,960,3,24,Unfurnished,Standard,11640000,12125,₹1Cr–₹2Cr
+HP0015,Hyderabad,Kondapur,Apartment,1180,2,18,Unfurnished,Premium,9800000,8305,₹50L–₹1Cr
+HP0016,Bengaluru,HSR Layout,Apartment,606,1,23,Unfurnished,Standard,6600000,10891,₹50L–₹1Cr
+HP0017,Hyderabad,Miyapur,Apartment,1867,4,11,Furnished,Premium,12540000,6717,₹1Cr–₹2Cr
+HP0018,Delhi NCR,Noida Sector 62,Apartment,1620,3,7,Unfurnished,Premium,15510000,9574,₹1Cr–₹2Cr
+HP0019,Mumbai,Navi Mumbai,Builder Floor,1275,3,13,Unfurnished,Basic,15980000,12533,₹1Cr–₹2Cr
+HP0020,Pune,Kharadi,Apartment,584,1,21,Unfurnished,Standard,5080000,8699,₹50L–₹1Cr
+HP0021,Mumbai,Navi Mumbai,Apartment,1238,3,24,Furnished,Standard,18280000,14766,₹1Cr–₹2Cr
+HP0022,Bengaluru,Yelahanka,Apartment,679,1,17,Semi-furnished,Standard,6780000,9985,₹50L–₹1Cr
+HP0023,Chennai,OMR,Apartment,1764,5,18,Semi-furnished,Standard,12840000,7279,₹1Cr–₹2Cr
+HP0024,Chennai,Anna Nagar,Builder Floor,1490,3,13,Unfurnished,Standard,13190000,8852,₹1Cr–₹2Cr
+HP0025,Mumbai,Navi Mumbai,Apartment,1190,3,8,Unfurnished,Standard,15390000,12933,₹1Cr–₹2Cr
+HP0026,Delhi NCR,Gurugram Sector 56,Apartment,350,1,10,Furnished,Standard,3470000,9914,Under ₹50L
+HP0027,Hyderabad,Gachibowli,Apartment,737,2,12,Unfurnished,Standard,5890000,7992,₹50L–₹1Cr
+HP0028,Delhi NCR,Noida Sector 62,Apartment,1439,2,21,Unfurnished,Basic,11690000,8124,₹1Cr–₹2Cr
+HP0029,Delhi NCR,Faridabad,Apartment,1659,3,14,Semi-furnished,Basic,11610000,6998,₹1Cr–₹2Cr
+HP0030,Pune,Wakad,Apartment,1616,3,20,Unfurnished,Basic,11630000,7197,₹1Cr–₹2Cr
+HP0031,Pune,Hinjawadi,Builder Floor,481,2,0,Unfurnished,Premium,3450000,7173,Under ₹50L
+HP0032,Chennai,Porur,Builder Floor,1277,3,19,Furnished,Premium,9730000,7619,₹50L–₹1Cr
+HP0033,Bengaluru,Whitefield,Apartment,1577,4,13,Semi-furnished,Premium,16650000,10558,₹1Cr–₹2Cr
+HP0034,Bengaluru,Electronic City,Builder Floor,453,1,25,Unfurnished,Basic,2940000,6490,Under ₹50L
+HP0035,Hyderabad,Kompally,Apartment,1147,3,12,Unfurnished,Standard,7560000,6591,₹50L–₹1Cr
+HP0036,Delhi NCR,Gurugram Sector 56,Villa,1265,3,12,Semi-furnished,Basic,12300000,9723,₹1Cr–₹2Cr
+HP0037,Delhi NCR,Faridabad,Apartment,1024,3,3,Unfurnished,Standard,8170000,7979,₹50L–₹1Cr
+HP0038,Hyderabad,Miyapur,Apartment,372,1,20,Unfurnished,Standard,1950000,5242,Under ₹50L
+HP0039,Bengaluru,Sarjapur,Apartment,1013,2,18,Semi-furnished,Premium,10160000,10030,₹1Cr–₹2Cr
+HP0040,Pune,Hinjawadi,Apartment,1013,1,22,Semi-furnished,Basic,5700000,5627,₹50L–₹1Cr
+HP0041,Bengaluru,Electronic City,Builder Floor,1088,4,2,Furnished,Standard,11290000,10377,₹1Cr–₹2Cr
+HP0042,Mumbai,Thane,Apartment,913,2,5,Semi-furnished,Premium,14130000,15476,₹1Cr–₹2Cr
+HP0043,Pune,Hinjawadi,Apartment,964,2,22,Unfurnished,Standard,5800000,6017,₹50L–₹1Cr
+HP0044,Bengaluru,Electronic City,Apartment,1133,3,1,Semi-furnished,Basic,9290000,8199,₹50L–₹1Cr
+HP0045,Mumbai,Andheri,Builder Floor,1336,3,13,Semi-furnished,Premium,21920000,16407,Above ₹2Cr
+HP0046,Mumbai,Mira Road,Builder Floor,1022,3,10,Unfurnished,Standard,11460000,11213,₹1Cr–₹2Cr
+HP0047,Bengaluru,Yelahanka,Apartment,978,1,24,Semi-furnished,Standard,6770000,6922,₹50L–₹1Cr
+HP0048,Bengaluru,Yelahanka,Apartment,1189,2,22,Unfurnished,Standard,7610000,6400,₹50L–₹1Cr
+HP0049,Pune,Hadapsar,Apartment,350,1,23,Furnished,Premium,2860000,8171,Under ₹50L
+HP0050,Delhi NCR,Dwarka,Builder Floor,1350,2,7,Furnished,Standard,15340000,11363,₹1Cr–₹2Cr
+HP0051,Delhi NCR,Greater Noida,Builder Floor,1150,3,15,Semi-furnished,Standard,7460000,6487,₹50L–₹1Cr
+HP0052,Delhi NCR,Greater Noida,Apartment,1167,2,18,Furnished,Standard,9600000,8226,₹50L–₹1Cr
+HP0053,Mumbai,Thane,Builder Floor,1554,4,25,Furnished,Basic,20000000,12870,₹1Cr–₹2Cr
+HP0054,Pune,Kharadi,Apartment,350,2,0,Unfurnished,Standard,2740000,7829,Under ₹50L
+HP0055,Pune,Wagholi,Builder Floor,350,1,25,Semi-furnished,Basic,2040000,5829,Under ₹50L
+HP0056,Mumbai,Andheri,Apartment,1265,2,9,Semi-furnished,Standard,18180000,14372,₹1Cr–₹2Cr
+HP0057,Hyderabad,LB Nagar,Apartment,1147,2,3,Unfurnished,Standard,8880000,7742,₹50L–₹1Cr
+HP0058,Hyderabad,LB Nagar,Apartment,1221,3,16,Semi-furnished,Standard,8090000,6626,₹50L–₹1Cr
+HP0059,Delhi NCR,Gurugram Sector 56,Apartment,956,2,20,Unfurnished,Standard,8690000,9090,₹50L–₹1Cr
+HP0060,Delhi NCR,Dwarka,Villa,1429,3,3,Furnished,Standard,15090000,10560,₹1Cr–₹2Cr
+HP0061,Pune,Wakad,Apartment,1542,4,1,Semi-furnished,Standard,14030000,9099,₹1Cr–₹2Cr
+HP0062,Hyderabad,Kondapur,Builder Floor,1353,3,23,Semi-furnished,Basic,9920000,7332,₹50L–₹1Cr
+HP0063,Hyderabad,Kompally,Builder Floor,1040,1,24,Semi-furnished,Premium,6000000,5769,₹50L–₹1Cr
+HP0064,Mumbai,Andheri,Builder Floor,350,1,4,Unfurnished,Premium,5920000,16914,₹50L–₹1Cr
+HP0065,Pune,Kharadi,Villa,1473,4,23,Furnished,Standard,17230000,11697,₹1Cr–₹2Cr
+HP0066,Hyderabad,Gachibowli,Apartment,1663,4,23,Unfurnished,Standard,13560000,8154,₹1Cr–₹2Cr
+HP0067,Hyderabad,Kondapur,Apartment,1421,3,25,Unfurnished,Basic,6340000,4462,₹50L–₹1Cr
+HP0068,Bengaluru,Yelahanka,Apartment,781,2,5,Semi-furnished,Basic,7240000,9270,₹50L–₹1Cr
+HP0069,Delhi NCR,Dwarka,Apartment,1433,3,15,Semi-furnished,Standard,13730000,9581,₹1Cr–₹2Cr
+HP0070,Bengaluru,Electronic City,Builder Floor,1511,4,25,Unfurnished,Premium,11880000,7862,₹1Cr–₹2Cr
+HP0071,Delhi NCR,Greater Noida,Apartment,1805,3,23,Unfurnished,Standard,11380000,6305,₹1Cr–₹2Cr
+HP0072,Bengaluru,Whitefield,Apartment,782,1,15,Unfurnished,Standard,5430000,6944,₹50L–₹1Cr
+HP0073,Mumbai,Andheri,Apartment,1055,2,5,Unfurnished,Premium,21310000,20199,Above ₹2Cr
+HP0074,Bengaluru,Electronic City,Apartment,1464,3,2,Unfurnished,Standard,10600000,7240,₹1Cr–₹2Cr
+HP0075,Delhi NCR,Dwarka,Builder Floor,1174,3,6,Semi-furnished,Standard,11580000,9864,₹1Cr–₹2Cr
+HP0076,Bengaluru,HSR Layout,Apartment,681,1,1,Unfurnished,Standard,7180000,10543,₹50L–₹1Cr
+HP0077,Bengaluru,HSR Layout,Builder Floor,1324,3,5,Unfurnished,Basic,12840000,9698,₹1Cr–₹2Cr
+HP0078,Pune,Hinjawadi,Apartment,1393,4,1,Semi-furnished,Premium,10150000,7286,₹1Cr–₹2Cr
+HP0079,Hyderabad,Gachibowli,Builder Floor,1187,3,19,Semi-furnished,Standard,10710000,9023,₹1Cr–₹2Cr
+HP0080,Mumbai,Thane,Apartment,1242,3,15,Unfurnished,Standard,13660000,10998,₹1Cr–₹2Cr
+HP0081,Pune,Hadapsar,Apartment,1041,2,13,Unfurnished,Standard,9390000,9020,₹50L–₹1Cr
+HP0082,Bengaluru,Sarjapur,Apartment,1771,3,21,Unfurnished,Premium,19640000,11090,₹1Cr–₹2Cr
+HP0083,Mumbai,Thane,Apartment,772,2,10,Furnished,Standard,14190000,18381,₹1Cr–₹2Cr
+HP0084,Delhi NCR,Noida Sector 62,Builder Floor,903,3,10,Unfurnished,Standard,8830000,9779,₹50L–₹1Cr
+HP0085,Delhi NCR,Noida Sector 62,Apartment,1155,2,5,Unfurnished,Basic,9490000,8216,₹50L–₹1Cr
+HP0086,Delhi NCR,Noida Sector 62,Apartment,1519,3,11,Semi-furnished,Premium,17930000,11804,₹1Cr–₹2Cr
+HP0087,Pune,Wakad,Builder Floor,521,1,4,Unfurnished,Standard,4130000,7927,Under ₹50L
+HP0088,Hyderabad,Gachibowli,Apartment,600,1,15,Unfurnished,Standard,3970000,6617,Under ₹50L
+HP0089,Delhi NCR,Gurugram Sector 56,Apartment,350,1,25,Unfurnished,Premium,4060000,11600,Under ₹50L
+HP0090,Hyderabad,Kondapur,Villa,1164,3,13,Semi-furnished,Basic,11350000,9751,₹1Cr–₹2Cr
+HP0091,Delhi NCR,Noida Sector 62,Apartment,680,2,7,Semi-furnished,Standard,6430000,9456,₹50L–₹1Cr
+HP0092,Pune,Wakad,Builder Floor,988,3,17,Semi-furnished,Standard,6620000,6700,₹50L–₹1Cr
+HP0093,Hyderabad,LB Nagar,Apartment,1428,4,21,Semi-furnished,Standard,9050000,6338,₹50L–₹1Cr
+HP0094,Bengaluru,Yelahanka,Builder Floor,881,2,12,Unfurnished,Standard,4870000,5528,Under ₹50L
+HP0095,Bengaluru,HSR Layout,Builder Floor,1247,2,6,Furnished,Standard,16400000,13152,₹1Cr–₹2Cr
+HP0096,Pune,Wakad,Builder Floor,1024,2,18,Semi-furnished,Basic,5940000,5801,₹50L–₹1Cr
+HP0097,Bengaluru,Sarjapur,Apartment,1432,3,4,Furnished,Basic,13770000,9616,₹1Cr–₹2Cr
+HP0098,Delhi NCR,Greater Noida,Builder Floor,1350,3,25,Semi-furnished,Basic,7290000,5400,₹50L–₹1Cr
+HP0099,Delhi NCR,Dwarka,Apartment,859,1,8,Unfurnished,Premium,7060000,8219,₹50L–₹1Cr
+HP0100,Chennai,Anna Nagar,Villa,1079,2,9,Unfurnished,Standard,10800000,10009,₹1Cr–₹2Cr
+HP0101,Chennai,Tambaram,Apartment,1588,3,18,Semi-furnished,Standard,9090000,5724,₹50L–₹1Cr
+HP0102,Pune,Hinjawadi,Apartment,1315,2,0,Unfurnished,Standard,9820000,7468,₹50L–₹1Cr
+HP0103,Bengaluru,Yelahanka,Builder Floor,563,1,5,Semi-furnished,Standard,3750000,6661,Under ₹50L
+HP0104,Chennai,OMR,Apartment,1425,4,3,Unfurnished,Basic,8360000,5867,₹50L–₹1Cr
+HP0105,Mumbai,Thane,Apartment,694,2,10,Unfurnished,Standard,6560000,9452,₹50L–₹1Cr
+HP0106,Pune,Hinjawadi,Builder Floor,1743,5,14,Furnished,Standard,8990000,5158,₹50L–₹1Cr
+HP0107,Hyderabad,Kompally,Apartment,1580,3,4,Semi-furnished,Standard,12870000,8146,₹1Cr–₹2Cr
+HP0108,Bengaluru,Yelahanka,Apartment,1272,2,8,Semi-furnished,Standard,12650000,9945,₹1Cr–₹2Cr
+HP0109,Delhi NCR,Gurugram Sector 56,Apartment,1216,3,20,Unfurnished,Premium,12510000,10288,₹1Cr–₹2Cr
+HP0110,Chennai,OMR,Apartment,1062,2,24,Semi-furnished,Premium,6970000,6563,₹50L–₹1Cr
+HP0111,Hyderabad,Gachibowli,Apartment,1435,3,0,Furnished,Basic,13200000,9199,₹1Cr–₹2Cr
+HP0112,Delhi NCR,Greater Noida,Apartment,994,3,16,Semi-furnished,Basic,7230000,7274,₹50L–₹1Cr
+HP0113,Bengaluru,Sarjapur,Apartment,1249,2,0,Semi-furnished,Basic,10240000,8199,₹1Cr–₹2Cr
+HP0114,Hyderabad,Miyapur,Apartment,1516,4,13,Semi-furnished,Standard,9870000,6511,₹50L–₹1Cr
+HP0115,Delhi NCR,Dwarka,Apartment,914,2,22,Unfurnished,Premium,8260000,9037,₹50L–₹1Cr
+HP0116,Mumbai,Mira Road,Apartment,891,1,20,Semi-furnished,Premium,10800000,12121,₹1Cr–₹2Cr
+HP0117,Mumbai,Borivali,Apartment,648,2,6,Furnished,Standard,9570000,14769,₹50L–₹1Cr
+HP0118,Pune,Kharadi,Apartment,703,2,6,Semi-furnished,Premium,7860000,11181,₹50L–₹1Cr
+HP0119,Bengaluru,Whitefield,Apartment,382,1,20,Semi-furnished,Standard,3100000,8115,Under ₹50L
+HP0120,Pune,Wagholi,Builder Floor,1457,3,21,Semi-furnished,Premium,10520000,7220,₹1Cr–₹2Cr
+HP0121,Hyderabad,Kompally,Apartment,1910,3,7,Semi-furnished,Standard,11850000,6204,₹1Cr–₹2Cr
+HP0122,Pune,Hinjawadi,Apartment,1749,3,0,Furnished,Basic,12850000,7347,₹1Cr–₹2Cr
+HP0123,Delhi NCR,Noida Sector 62,Apartment,467,2,11,Semi-furnished,Basic,4630000,9914,Under ₹50L
+HP0124,Bengaluru,HSR Layout,Apartment,1454,3,16,Unfurnished,Premium,15710000,10805,₹1Cr–₹2Cr
+HP0125,Delhi NCR,Dwarka,Builder Floor,1747,3,11,Semi-furnished,Standard,17400000,9960,₹1Cr–₹2Cr
+HP0126,Hyderabad,Kondapur,Builder Floor,958,2,24,Semi-furnished,Standard,5360000,5595,₹50L–₹1Cr
+HP0127,Bengaluru,HSR Layout,Builder Floor,1193,2,21,Unfurnished,Standard,10400000,8718,₹1Cr–₹2Cr
+HP0128,Delhi NCR,Greater Noida,Apartment,350,1,20,Semi-furnished,Standard,2450000,7000,Under ₹50L
+HP0129,Delhi NCR,Dwarka,Apartment,1262,3,0,Furnished,Premium,18770000,14873,₹1Cr–₹2Cr
+HP0130,Hyderabad,Kompally,Apartment,703,1,22,Semi-furnished,Basic,2950000,4196,Under ₹50L
+HP0131,Delhi NCR,Greater Noida,Apartment,1234,2,19,Unfurnished,Basic,7400000,5997,₹50L–₹1Cr
+HP0132,Chennai,Anna Nagar,Apartment,494,1,10,Semi-furnished,Standard,5060000,10243,₹50L–₹1Cr
+HP0133,Hyderabad,LB Nagar,Apartment,1378,3,15,Semi-furnished,Standard,8860000,6430,₹50L–₹1Cr
+HP0134,Bengaluru,Whitefield,Apartment,1580,4,21,Unfurnished,Basic,12160000,7696,₹1Cr–₹2Cr
+HP0135,Hyderabad,LB Nagar,Builder Floor,821,1,23,Semi-furnished,Basic,5120000,6236,₹50L–₹1Cr
+HP0136,Delhi NCR,Greater Noida,Apartment,672,2,14,Semi-furnished,Standard,4980000,7411,Under ₹50L
+HP0137,Chennai,Velachery,Apartment,350,1,1,Furnished,Standard,3770000,10771,Under ₹50L
+HP0138,Hyderabad,Kompally,Builder Floor,1038,3,16,Unfurnished,Basic,5690000,5482,₹50L–₹1Cr
+HP0139,Mumbai,Andheri,Builder Floor,906,1,17,Unfurnished,Basic,14480000,15982,₹1Cr–₹2Cr
+HP0140,Delhi NCR,Gurugram Sector 56,Apartment,499,2,1,Semi-furnished,Standard,5210000,10441,₹50L–₹1Cr
+HP0141,Hyderabad,Kondapur,Apartment,1340,2,21,Unfurnished,Premium,9640000,7194,₹50L–₹1Cr
+HP0142,Hyderabad,LB Nagar,Apartment,961,3,5,Semi-furnished,Premium,7920000,8241,₹50L–₹1Cr
+HP0143,Chennai,Anna Nagar,Apartment,698,2,23,Semi-furnished,Standard,4800000,6877,Under ₹50L
+HP0144,Hyderabad,Kondapur,Apartment,917,1,14,Unfurnished,Standard,7170000,7819,₹50L–₹1Cr
+HP0145,Hyderabad,LB Nagar,Apartment,1600,3,8,Semi-furnished,Premium,12690000,7931,₹1Cr–₹2Cr
+HP0146,Bengaluru,Electronic City,Apartment,1403,3,1,Furnished,Standard,11680000,8325,₹1Cr–₹2Cr
+HP0147,Bengaluru,Yelahanka,Apartment,1095,3,0,Semi-furnished,Standard,9700000,8858,₹50L–₹1Cr
+HP0148,Hyderabad,Kompally,Builder Floor,1410,3,19,Semi-furnished,Standard,7180000,5092,₹50L–₹1Cr
+HP0149,Bengaluru,HSR Layout,Builder Floor,662,1,9,Semi-furnished,Standard,7690000,11616,₹50L–₹1Cr
+HP0150,Delhi NCR,Dwarka,Apartment,1164,3,21,Unfurnished,Standard,8920000,7663,₹50L–₹1Cr
+HP0151,Mumbai,Borivali,Apartment,1212,3,5,Unfurnished,Standard,18880000,15578,₹1Cr–₹2Cr
+HP0152,Chennai,Velachery,Apartment,953,1,23,Semi-furnished,Basic,6020000,6317,₹50L–₹1Cr
+HP0153,Delhi NCR,Noida Sector 62,Builder Floor,1333,2,24,Semi-furnished,Premium,13200000,9902,₹1Cr–₹2Cr
+HP0154,Hyderabad,Gachibowli,Builder Floor,822,2,2,Unfurnished,Standard,7200000,8759,₹50L–₹1Cr
+HP0155,Delhi NCR,Greater Noida,Builder Floor,1364,4,16,Unfurnished,Standard,9700000,7111,₹50L–₹1Cr
+HP0156,Pune,Hinjawadi,Apartment,1382,4,24,Furnished,Basic,8670000,6274,₹50L–₹1Cr
+HP0157,Bengaluru,Yelahanka,Apartment,350,1,8,Unfurnished,Standard,2100000,6000,Under ₹50L
+HP0158,Pune,Wagholi,Apartment,1650,4,1,Semi-furnished,Standard,13270000,8042,₹1Cr–₹2Cr
+HP0159,Pune,Hinjawadi,Apartment,350,1,22,Semi-furnished,Basic,2000000,5714,Under ₹50L
+HP0160,Mumbai,Andheri,Builder Floor,891,1,12,Semi-furnished,Standard,16070000,18036,₹1Cr–₹2Cr
+HP0161,Delhi NCR,Gurugram Sector 56,Apartment,1581,3,0,Unfurnished,Standard,17670000,11176,₹1Cr–₹2Cr
+HP0162,Chennai,Velachery,Apartment,1017,2,21,Unfurnished,Premium,7100000,6981,₹50L–₹1Cr
+HP0163,Bengaluru,Yelahanka,Apartment,534,1,17,Semi-furnished,Basic,3280000,6142,Under ₹50L
+HP0164,Delhi NCR,Gurugram Sector 56,Apartment,691,2,1,Semi-furnished,Premium,9110000,13184,₹50L–₹1Cr
+HP0165,Hyderabad,Kompally,Apartment,1581,3,6,Unfurnished,Standard,9480000,5996,₹50L–₹1Cr
+HP0166,Bengaluru,HSR Layout,Apartment,350,1,0,Semi-furnished,Basic,4150000,11857,Under ₹50L
+HP0167,Mumbai,Mira Road,Builder Floor,1624,4,24,Semi-furnished,Basic,16030000,9871,₹1Cr–₹2Cr
+HP0168,Mumbai,Borivali,Builder Floor,1127,2,0,Unfurnished,Basic,15920000,14126,₹1Cr–₹2Cr
+HP0169,Bengaluru,Electronic City,Builder Floor,649,2,20,Semi-furnished,Standard,4870000,7504,Under ₹50L
+HP0170,Chennai,Anna Nagar,Apartment,905,2,13,Unfurnished,Standard,7520000,8309,₹50L–₹1Cr
+HP0171,Bengaluru,Sarjapur,Apartment,723,2,15,Semi-furnished,Standard,5970000,8257,₹50L–₹1Cr
+HP0172,Hyderabad,LB Nagar,Apartment,1514,3,21,Unfurnished,Basic,9170000,6057,₹50L–₹1Cr
+HP0173,Bengaluru,Yelahanka,Apartment,1458,3,23,Semi-furnished,Premium,13450000,9225,₹1Cr–₹2Cr
+HP0174,Chennai,Velachery,Apartment,428,1,3,Unfurnished,Basic,3020000,7056,Under ₹50L
+HP0175,Delhi NCR,Faridabad,Apartment,980,2,0,Semi-furnished,Standard,8260000,8429,₹50L–₹1Cr
+HP0176,Delhi NCR,Noida Sector 62,Apartment,787,2,3,Semi-furnished,Premium,8620000,10953,₹50L–₹1Cr
+HP0177,Bengaluru,Electronic City,Apartment,1693,3,17,Furnished,Premium,15750000,9303,₹1Cr–₹2Cr
+HP0178,Chennai,Porur,Builder Floor,583,1,14,Semi-furnished,Standard,4750000,8148,Under ₹50L
+HP0179,Chennai,Anna Nagar,Apartment,1824,3,2,Furnished,Standard,20840000,11425,Above ₹2Cr
+HP0180,Pune,Kharadi,Apartment,1136,3,6,Unfurnished,Basic,9560000,8415,₹50L–₹1Cr
+HP0181,Chennai,Velachery,Apartment,662,2,13,Unfurnished,Basic,4530000,6843,Under ₹50L
+HP0182,Chennai,Porur,Apartment,866,2,18,Unfurnished,Standard,5050000,5831,₹50L–₹1Cr
+HP0183,Hyderabad,Kondapur,Builder Floor,813,3,8,Semi-furnished,Basic,5800000,7134,₹50L–₹1Cr
+HP0184,Bengaluru,Yelahanka,Apartment,615,1,24,Semi-furnished,Standard,4560000,7415,Under ₹50L
+HP0185,Mumbai,Navi Mumbai,Builder Floor,1190,4,25,Furnished,Standard,17680000,14857,₹1Cr–₹2Cr
+HP0186,Pune,Kharadi,Builder Floor,634,1,19,Semi-furnished,Premium,6650000,10489,₹50L–₹1Cr
+HP0187,Bengaluru,Electronic City,Apartment,350,1,11,Semi-furnished,Premium,2650000,7571,Under ₹50L
+HP0188,Delhi NCR,Noida Sector 62,Apartment,991,2,22,Unfurnished,Premium,10020000,10111,₹1Cr–₹2Cr
+HP0189,Pune,Wagholi,Apartment,393,1,18,Unfurnished,Standard,2350000,5980,Under ₹50L
+HP0190,Bengaluru,Electronic City,Apartment,834,2,13,Semi-furnished,Basic,5210000,6247,₹50L–₹1Cr
+HP0191,Chennai,OMR,Apartment,768,2,11,Unfurnished,Basic,5470000,7122,₹50L–₹1Cr
+HP0192,Bengaluru,Electronic City,Villa,784,3,21,Unfurnished,Standard,7470000,9528,₹50L–₹1Cr
+HP0193,Delhi NCR,Gurugram Sector 56,Apartment,1990,4,14,Furnished,Standard,22510000,11312,Above ₹2Cr
+HP0194,Mumbai,Thane,Builder Floor,1174,3,4,Furnished,Standard,19720000,16797,₹1Cr–₹2Cr
+HP0195,Delhi NCR,Noida Sector 62,Apartment,1253,2,25,Semi-furnished,Standard,11520000,9194,₹1Cr–₹2Cr
+HP0196,Delhi NCR,Dwarka,Villa,404,1,1,Semi-furnished,Standard,5480000,13564,₹50L–₹1Cr
+HP0197,Hyderabad,Kompally,Apartment,875,2,18,Furnished,Standard,6350000,7257,₹50L–₹1Cr
+HP0198,Mumbai,Borivali,Apartment,1240,2,17,Unfurnished,Standard,13200000,10645,₹1Cr–₹2Cr
+HP0199,Delhi NCR,Greater Noida,Apartment,720,1,15,Semi-furnished,Standard,6440000,8944,₹50L–₹1Cr
+HP0200,Bengaluru,Electronic City,Apartment,1531,5,1,Unfurnished,Standard,13490000,8811,₹1Cr–₹2Cr
+HP0201,Mumbai,Mira Road,Builder Floor,645,1,12,Furnished,Premium,8780000,13612,₹50L–₹1Cr
+HP0202,Chennai,Velachery,Apartment,1030,1,23,Furnished,Standard,7090000,6883,₹50L–₹1Cr
+HP0203,Hyderabad,Miyapur,Apartment,904,1,6,Semi-furnished,Standard,6340000,7013,₹50L–₹1Cr
+HP0204,Delhi NCR,Gurugram Sector 56,Apartment,1219,3,17,Unfurnished,Premium,12230000,10033,₹1Cr–₹2Cr
+HP0205,Delhi NCR,Faridabad,Apartment,881,2,22,Semi-furnished,Basic,5790000,6572,₹50L–₹1Cr
+HP0206,Bengaluru,Yelahanka,Apartment,1036,2,24,Unfurnished,Standard,7590000,7326,₹50L–₹1Cr
+HP0207,Delhi NCR,Gurugram Sector 56,Apartment,1051,3,13,Furnished,Standard,10810000,10285,₹1Cr–₹2Cr
+HP0208,Pune,Wakad,Apartment,842,1,8,Unfurnished,Standard,5890000,6995,₹50L–₹1Cr
+HP0209,Delhi NCR,Gurugram Sector 56,Apartment,1354,3,18,Unfurnished,Basic,12000000,8863,₹1Cr–₹2Cr
+HP0210,Hyderabad,LB Nagar,Apartment,1250,2,12,Semi-furnished,Premium,9490000,7592,₹50L–₹1Cr
+HP0211,Pune,Wagholi,Villa,1113,2,16,Semi-furnished,Premium,9760000,8769,₹50L–₹1Cr
+HP0212,Hyderabad,LB Nagar,Apartment,969,2,19,Furnished,Basic,5630000,5810,₹50L–₹1Cr
+HP0213,Delhi NCR,Dwarka,Apartment,1485,2,18,Unfurnished,Basic,11000000,7407,₹1Cr–₹2Cr
+HP0214,Mumbai,Andheri,Apartment,1051,3,6,Furnished,Basic,20190000,19210,Above ₹2Cr
+HP0215,Pune,Hinjawadi,Apartment,1021,3,19,Unfurnished,Standard,6580000,6445,₹50L–₹1Cr
+HP0216,Pune,Hadapsar,Apartment,1194,3,14,Unfurnished,Standard,7630000,6390,₹50L–₹1Cr
+HP0217,Delhi NCR,Greater Noida,Apartment,1863,4,24,Semi-furnished,Basic,9990000,5362,₹50L–₹1Cr
+HP0218,Delhi NCR,Dwarka,Apartment,587,2,17,Unfurnished,Premium,5500000,9370,₹50L–₹1Cr
+HP0219,Chennai,Tambaram,Apartment,1473,2,23,Semi-furnished,Standard,9060000,6151,₹50L–₹1Cr
+HP0220,Bengaluru,Sarjapur,Apartment,355,1,25,Unfurnished,Standard,2830000,7972,Under ₹50L
+HP0221,Bengaluru,Sarjapur,Villa,1241,3,25,Unfurnished,Standard,10430000,8405,₹1Cr–₹2Cr
+HP0222,Hyderabad,Kondapur,Apartment,1812,4,19,Semi-furnished,Standard,14270000,7875,₹1Cr–₹2Cr
+HP0223,Pune,Hinjawadi,Apartment,1355,3,15,Unfurnished,Standard,9870000,7284,₹50L–₹1Cr
+HP0224,Chennai,Anna Nagar,Apartment,1222,2,3,Semi-furnished,Standard,11400000,9329,₹1Cr–₹2Cr
+HP0225,Bengaluru,Sarjapur,Apartment,915,1,10,Semi-furnished,Standard,6570000,7180,₹50L–₹1Cr
+HP0226,Chennai,Porur,Builder Floor,1163,2,12,Unfurnished,Premium,8580000,7377,₹50L–₹1Cr
+HP0227,Delhi NCR,Greater Noida,Apartment,1044,2,20,Semi-furnished,Standard,9060000,8678,₹50L–₹1Cr
+HP0228,Hyderabad,Gachibowli,Apartment,820,2,15,Unfurnished,Premium,6320000,7707,₹50L–₹1Cr
+HP0229,Pune,Hadapsar,Apartment,1028,1,11,Semi-furnished,Standard,7900000,7685,₹50L–₹1Cr
+HP0230,Delhi NCR,Dwarka,Apartment,1233,2,3,Unfurnished,Standard,10960000,8889,₹1Cr–₹2Cr
+HP0231,Delhi NCR,Greater Noida,Villa,828,1,18,Furnished,Standard,7610000,9191,₹50L–₹1Cr
+HP0232,Bengaluru,Yelahanka,Apartment,811,1,11,Semi-furnished,Premium,7260000,8952,₹50L–₹1Cr
+HP0233,Chennai,Anna Nagar,Builder Floor,579,1,0,Semi-furnished,Standard,5920000,10225,₹50L–₹1Cr
+HP0234,Hyderabad,Kompally,Apartment,1314,2,7,Furnished,Basic,8750000,6659,₹50L–₹1Cr
+HP0235,Chennai,OMR,Villa,1379,2,22,Unfurnished,Basic,10710000,7766,₹1Cr–₹2Cr
+HP0236,Mumbai,Thane,Apartment,1247,3,3,Furnished,Basic,18160000,14563,₹1Cr–₹2Cr
+HP0237,Hyderabad,Kondapur,Apartment,1555,3,10,Semi-furnished,Premium,13460000,8656,₹1Cr–₹2Cr
+HP0238,Mumbai,Borivali,Builder Floor,1187,2,13,Furnished,Premium,17880000,15063,₹1Cr–₹2Cr
+HP0239,Delhi NCR,Dwarka,Apartment,1315,3,2,Furnished,Standard,10960000,8335,₹1Cr–₹2Cr
+HP0240,Delhi NCR,Greater Noida,Apartment,1278,2,4,Furnished,Basic,10230000,8005,₹1Cr–₹2Cr
+HP0241,Mumbai,Navi Mumbai,Villa,1112,2,24,Unfurnished,Premium,22110000,19883,Above ₹2Cr
+HP0242,Mumbai,Andheri,Apartment,927,2,15,Semi-furnished,Standard,16290000,17573,₹1Cr–₹2Cr
+HP0243,Bengaluru,Electronic City,Builder Floor,2080,4,5,Furnished,Standard,19300000,9279,₹1Cr–₹2Cr
+HP0244,Hyderabad,Kompally,Builder Floor,960,2,4,Semi-furnished,Standard,5930000,6177,₹50L–₹1Cr
+HP0245,Pune,Kharadi,Builder Floor,870,2,11,Unfurnished,Standard,7190000,8264,₹50L–₹1Cr
+HP0246,Mumbai,Thane,Builder Floor,1332,3,18,Furnished,Basic,19380000,14550,₹1Cr–₹2Cr
+HP0247,Pune,Kharadi,Apartment,1256,3,18,Unfurnished,Standard,13080000,10414,₹1Cr–₹2Cr
+HP0248,Bengaluru,Yelahanka,Apartment,560,1,5,Semi-furnished,Standard,5350000,9554,₹50L–₹1Cr
+HP0249,Bengaluru,Sarjapur,Apartment,1622,3,18,Semi-furnished,Basic,13870000,8551,₹1Cr–₹2Cr
+HP0250,Bengaluru,Electronic City,Apartment,1110,3,23,Unfurnished,Standard,7550000,6802,₹50L–₹1Cr
+HP0251,Pune,Wagholi,Builder Floor,683,2,5,Semi-furnished,Standard,4750000,6955,Under ₹50L
+HP0252,Mumbai,Mira Road,Apartment,1649,4,0,Unfurnished,Standard,18610000,11286,₹1Cr–₹2Cr
+HP0253,Hyderabad,LB Nagar,Apartment,1413,3,24,Semi-furnished,Premium,8730000,6178,₹50L–₹1Cr
+HP0254,Bengaluru,Electronic City,Apartment,619,1,13,Furnished,Premium,5040000,8142,₹50L–₹1Cr
+HP0255,Bengaluru,Sarjapur,Apartment,1896,4,20,Unfurnished,Standard,14990000,7906,₹1Cr–₹2Cr
+HP0256,Pune,Kharadi,Builder Floor,1427,3,8,Semi-furnished,Standard,12720000,8914,₹1Cr–₹2Cr
+HP0257,Mumbai,Thane,Apartment,1146,2,7,Unfurnished,Standard,12750000,11126,₹1Cr–₹2Cr
+HP0258,Delhi NCR,Noida Sector 62,Apartment,1818,4,5,Furnished,Standard,18940000,10418,₹1Cr–₹2Cr
+HP0259,Delhi NCR,Faridabad,Builder Floor,1217,3,5,Furnished,Basic,8750000,7190,₹50L–₹1Cr
+HP0260,Hyderabad,Gachibowli,Villa,1138,2,12,Unfurnished,Standard,9580000,8418,₹50L–₹1Cr
+HP0261,Delhi NCR,Gurugram Sector 56,Apartment,873,2,2,Semi-furnished,Standard,9050000,10367,₹50L–₹1Cr
+HP0262,Mumbai,Borivali,Villa,1394,4,21,Semi-furnished,Standard,20730000,14871,Above ₹2Cr
+HP0263,Bengaluru,Whitefield,Apartment,1350,3,13,Semi-furnished,Premium,13490000,9993,₹1Cr–₹2Cr
+HP0264,Delhi NCR,Gurugram Sector 56,Builder Floor,1156,3,23,Semi-furnished,Standard,11790000,10199,₹1Cr–₹2Cr
+HP0265,Chennai,Velachery,Apartment,818,2,13,Semi-furnished,Standard,4870000,5954,Under ₹50L
+HP0266,Delhi NCR,Gurugram Sector 56,Apartment,1205,2,7,Semi-furnished,Basic,8880000,7369,₹50L–₹1Cr
+HP0267,Bengaluru,Electronic City,Apartment,1121,1,13,Unfurnished,Basic,7480000,6673,₹50L–₹1Cr
+HP0268,Delhi NCR,Greater Noida,Apartment,590,1,4,Semi-furnished,Standard,4610000,7814,Under ₹50L
+HP0269,Delhi NCR,Dwarka,Apartment,532,1,21,Furnished,Standard,5260000,9887,₹50L–₹1Cr
+HP0270,Delhi NCR,Greater Noida,Apartment,1387,2,18,Unfurnished,Basic,7930000,5717,₹50L–₹1Cr
+HP0271,Delhi NCR,Faridabad,Apartment,350,1,3,Semi-furnished,Basic,2230000,6371,Under ₹50L
+HP0272,Delhi NCR,Greater Noida,Apartment,1236,3,15,Unfurnished,Standard,8370000,6772,₹50L–₹1Cr
+HP0273,Delhi NCR,Greater Noida,Apartment,949,1,13,Furnished,Standard,7150000,7534,₹50L–₹1Cr
+HP0274,Hyderabad,Gachibowli,Apartment,1699,3,5,Semi-furnished,Standard,18600000,10948,₹1Cr–₹2Cr
+HP0275,Pune,Wagholi,Builder Floor,943,3,3,Semi-furnished,Standard,6230000,6607,₹50L–₹1Cr
+HP0276,Bengaluru,HSR Layout,Villa,1427,2,19,Unfurnished,Basic,14860000,10413,₹1Cr–₹2Cr
+HP0277,Bengaluru,Sarjapur,Apartment,983,3,6,Semi-furnished,Basic,10740000,10926,₹1Cr–₹2Cr
+HP0278,Hyderabad,LB Nagar,Apartment,1198,2,13,Furnished,Basic,8440000,7045,₹50L–₹1Cr
+HP0279,Mumbai,Andheri,Apartment,1459,3,6,Semi-furnished,Standard,27460000,18821,Above ₹2Cr
+HP0280,Mumbai,Navi Mumbai,Apartment,956,3,16,Semi-furnished,Basic,12850000,13441,₹1Cr–₹2Cr
+HP0281,Delhi NCR,Dwarka,Builder Floor,1569,4,1,Semi-furnished,Standard,16290000,10382,₹1Cr–₹2Cr
+HP0282,Delhi NCR,Dwarka,Apartment,733,2,9,Semi-furnished,Premium,7960000,10859,₹50L–₹1Cr
+HP0283,Bengaluru,Electronic City,Apartment,1274,2,14,Semi-furnished,Standard,9980000,7834,₹50L–₹1Cr
+HP0284,Bengaluru,Sarjapur,Apartment,1538,4,11,Unfurnished,Premium,14540000,9454,₹1Cr–₹2Cr
+HP0285,Hyderabad,Kompally,Apartment,1427,3,15,Unfurnished,Basic,7180000,5032,₹50L–₹1Cr
+HP0286,Bengaluru,HSR Layout,Builder Floor,1955,4,4,Semi-furnished,Standard,22290000,11402,Above ₹2Cr
+HP0287,Delhi NCR,Noida Sector 62,Apartment,829,2,11,Furnished,Premium,11640000,14041,₹1Cr–₹2Cr
+HP0288,Bengaluru,HSR Layout,Apartment,571,1,19,Furnished,Standard,7320000,12820,₹50L–₹1Cr
+HP0289,Hyderabad,Miyapur,Apartment,732,2,8,Furnished,Standard,5400000,7377,₹50L–₹1Cr
+HP0290,Delhi NCR,Greater Noida,Villa,1427,3,4,Semi-furnished,Premium,16080000,11268,₹1Cr–₹2Cr
+HP0291,Mumbai,Borivali,Apartment,1359,2,22,Unfurnished,Standard,14900000,10964,₹1Cr–₹2Cr
+HP0292,Delhi NCR,Faridabad,Builder Floor,1193,3,20,Semi-furnished,Standard,7810000,6547,₹50L–₹1Cr
+HP0293,Chennai,Anna Nagar,Builder Floor,678,2,17,Furnished,Standard,6650000,9808,₹50L–₹1Cr
+HP0294,Delhi NCR,Gurugram Sector 56,Apartment,1472,4,20,Semi-furnished,Basic,15420000,10476,₹1Cr–₹2Cr
+HP0295,Mumbai,Mira Road,Builder Floor,636,1,20,Semi-furnished,Basic,5980000,9403,₹50L–₹1Cr
+HP0296,Chennai,Velachery,Apartment,1637,3,19,Semi-furnished,Basic,10510000,6420,₹1Cr–₹2Cr
+HP0297,Chennai,OMR,Builder Floor,2350,5,13,Semi-furnished,Premium,22570000,9604,Above ₹2Cr
+HP0298,Mumbai,Andheri,Apartment,1304,3,0,Furnished,Standard,26310000,20176,Above ₹2Cr
+HP0299,Mumbai,Thane,Apartment,1395,3,15,Semi-furnished,Standard,23210000,16638,Above ₹2Cr
+HP0300,Pune,Hinjawadi,Apartment,943,2,7,Semi-furnished,Standard,6680000,7084,₹50L–₹1Cr
+HP0301,Mumbai,Mira Road,Apartment,390,2,20,Unfurnished,Standard,4380000,11231,Under ₹50L
+HP0302,Delhi NCR,Faridabad,Apartment,897,1,12,Semi-furnished,Premium,7110000,7926,₹50L–₹1Cr
+HP0303,Hyderabad,Kondapur,Apartment,691,1,23,Unfurnished,Standard,5350000,7742,₹50L–₹1Cr
+HP0304,Hyderabad,LB Nagar,Apartment,542,1,15,Furnished,Standard,4880000,9004,Under ₹50L
+HP0305,Mumbai,Thane,Apartment,1873,3,14,Semi-furnished,Premium,25240000,13476,Above ₹2Cr
+HP0306,Hyderabad,Kondapur,Apartment,1265,3,23,Semi-furnished,Premium,10040000,7937,₹1Cr–₹2Cr
+HP0307,Bengaluru,Yelahanka,Villa,1309,4,12,Unfurnished,Premium,14000000,10695,₹1Cr–₹2Cr
+HP0308,Pune,Wakad,Villa,1020,2,9,Semi-furnished,Standard,10110000,9912,₹1Cr–₹2Cr
+HP0309,Bengaluru,Yelahanka,Apartment,1077,2,9,Semi-furnished,Basic,7370000,6843,₹50L–₹1Cr
+HP0310,Delhi NCR,Greater Noida,Apartment,1555,2,22,Unfurnished,Standard,11270000,7248,₹1Cr–₹2Cr
+HP0311,Hyderabad,Gachibowli,Builder Floor,1136,2,19,Furnished,Standard,11470000,10097,₹1Cr–₹2Cr
+HP0312,Bengaluru,Whitefield,Builder Floor,1373,3,4,Unfurnished,Premium,13530000,9854,₹1Cr–₹2Cr
+HP0313,Bengaluru,Sarjapur,Apartment,1068,2,12,Semi-furnished,Basic,8880000,8315,₹50L–₹1Cr
+HP0314,Bengaluru,HSR Layout,Builder Floor,1006,3,9,Unfurnished,Standard,8600000,8549,₹50L–₹1Cr
+HP0315,Bengaluru,HSR Layout,Apartment,559,1,16,Semi-furnished,Premium,5850000,10465,₹50L–₹1Cr
+HP0316,Bengaluru,HSR Layout,Apartment,350,1,1,Semi-furnished,Premium,4580000,13086,Under ₹50L
+HP0317,Bengaluru,HSR Layout,Builder Floor,1040,2,18,Furnished,Standard,11410000,10971,₹1Cr–₹2Cr
+HP0318,Pune,Hadapsar,Apartment,1174,1,19,Unfurnished,Premium,7940000,6763,₹50L–₹1Cr
+HP0319,Bengaluru,HSR Layout,Builder Floor,610,1,5,Furnished,Basic,6100000,10000,₹50L–₹1Cr
+HP0320,Chennai,OMR,Apartment,1136,3,3,Semi-furnished,Standard,7390000,6505,₹50L–₹1Cr
+HP0321,Chennai,Tambaram,Apartment,1173,1,16,Unfurnished,Basic,6470000,5516,₹50L–₹1Cr
+HP0322,Hyderabad,Miyapur,Apartment,350,1,6,Unfurnished,Premium,1860000,5314,Under ₹50L
+HP0323,Bengaluru,Whitefield,Apartment,766,1,24,Unfurnished,Premium,6340000,8277,₹50L–₹1Cr
+HP0324,Hyderabad,Kondapur,Apartment,1321,4,20,Furnished,Basic,7770000,5882,₹50L–₹1Cr
+HP0325,Mumbai,Borivali,Apartment,1313,3,24,Unfurnished,Basic,15310000,11660,₹1Cr–₹2Cr
+HP0326,Pune,Hadapsar,Apartment,665,1,13,Semi-furnished,Standard,3940000,5925,Under ₹50L
+HP0327,Mumbai,Thane,Builder Floor,1217,3,24,Semi-furnished,Standard,15220000,12506,₹1Cr–₹2Cr
+HP0328,Hyderabad,Gachibowli,Apartment,1579,3,0,Furnished,Premium,21950000,13901,Above ₹2Cr
+HP0329,Pune,Kharadi,Apartment,1476,4,7,Semi-furnished,Basic,15630000,10589,₹1Cr–₹2Cr
+HP0330,Bengaluru,HSR Layout,Builder Floor,1110,2,0,Semi-furnished,Premium,10950000,9865,₹1Cr–₹2Cr
+HP0331,Pune,Wagholi,Apartment,953,3,17,Unfurnished,Standard,6010000,6306,₹50L–₹1Cr
+HP0332,Delhi NCR,Gurugram Sector 56,Builder Floor,886,2,13,Furnished,Standard,8360000,9436,₹50L–₹1Cr
+HP0333,Pune,Wagholi,Apartment,1346,2,7,Unfurnished,Basic,6890000,5119,₹50L–₹1Cr
+HP0334,Mumbai,Navi Mumbai,Apartment,1232,2,7,Unfurnished,Premium,18380000,14919,₹1Cr–₹2Cr
+HP0335,Delhi NCR,Gurugram Sector 56,Builder Floor,1414,3,16,Furnished,Standard,17030000,12044,₹1Cr–₹2Cr
+HP0336,Pune,Hinjawadi,Apartment,1205,2,4,Unfurnished,Standard,8550000,7095,₹50L–₹1Cr
+HP0337,Delhi NCR,Gurugram Sector 56,Apartment,1494,3,13,Unfurnished,Standard,13000000,8701,₹1Cr–₹2Cr
+HP0338,Pune,Hinjawadi,Builder Floor,1190,2,15,Semi-furnished,Premium,9210000,7739,₹50L–₹1Cr
+HP0339,Delhi NCR,Gurugram Sector 56,Apartment,1480,3,6,Unfurnished,Premium,12050000,8142,₹1Cr–₹2Cr
+HP0340,Chennai,Velachery,Builder Floor,1516,3,5,Unfurnished,Premium,11420000,7533,₹1Cr–₹2Cr
+HP0341,Delhi NCR,Dwarka,Builder Floor,812,2,9,Semi-furnished,Standard,6650000,8190,₹50L–₹1Cr
+HP0342,Chennai,OMR,Villa,391,1,15,Semi-furnished,Premium,3610000,9233,Under ₹50L
+HP0343,Mumbai,Andheri,Apartment,1798,4,6,Semi-furnished,Standard,30950000,17214,Above ₹2Cr
+HP0344,Hyderabad,LB Nagar,Apartment,1258,3,9,Unfurnished,Standard,8580000,6820,₹50L–₹1Cr
+HP0345,Mumbai,Thane,Builder Floor,430,2,14,Semi-furnished,Standard,5610000,13047,₹50L–₹1Cr
+HP0346,Mumbai,Andheri,Apartment,850,2,4,Furnished,Standard,16590000,19518,₹1Cr–₹2Cr
+HP0347,Chennai,Velachery,Apartment,1474,4,14,Unfurnished,Premium,12650000,8582,₹1Cr–₹2Cr
+HP0348,Bengaluru,Sarjapur,Apartment,1033,4,3,Unfurnished,Premium,10330000,10000,₹1Cr–₹2Cr
+HP0349,Hyderabad,Kompally,Apartment,935,2,3,Unfurnished,Standard,5720000,6118,₹50L–₹1Cr
+HP0350,Delhi NCR,Greater Noida,Apartment,1738,4,6,Semi-furnished,Standard,13910000,8003,₹1Cr–₹2Cr
+HP0351,Pune,Wakad,Apartment,710,2,7,Unfurnished,Premium,7100000,10000,₹50L–₹1Cr
+HP0352,Delhi NCR,Dwarka,Apartment,815,1,0,Semi-furnished,Premium,8430000,10344,₹50L–₹1Cr
+HP0353,Hyderabad,Kompally,Apartment,1239,2,25,Furnished,Standard,7820000,6312,₹50L–₹1Cr
+HP0354,Hyderabad,Miyapur,Villa,1314,2,8,Unfurnished,Basic,9980000,7595,₹50L–₹1Cr
+HP0355,Hyderabad,LB Nagar,Apartment,1358,3,20,Semi-furnished,Standard,8090000,5957,₹50L–₹1Cr
+HP0356,Hyderabad,LB Nagar,Apartment,1533,3,23,Unfurnished,Premium,13200000,8611,₹1Cr–₹2Cr
+HP0357,Mumbai,Mira Road,Apartment,1233,3,20,Unfurnished,Standard,11300000,9165,₹1Cr–₹2Cr
+HP0358,Mumbai,Borivali,Apartment,1356,3,21,Semi-furnished,Standard,17040000,12566,₹1Cr–₹2Cr
+HP0359,Hyderabad,Kondapur,Villa,1041,3,2,Semi-furnished,Standard,9230000,8866,₹50L–₹1Cr
+HP0360,Hyderabad,Kompally,Builder Floor,1176,2,9,Furnished,Standard,10190000,8665,₹1Cr–₹2Cr
+HP0361,Chennai,OMR,Apartment,1195,2,19,Semi-furnished,Standard,7560000,6326,₹50L–₹1Cr
+HP0362,Delhi NCR,Gurugram Sector 56,Apartment,1240,3,14,Unfurnished,Premium,12340000,9952,₹1Cr–₹2Cr
+HP0363,Delhi NCR,Noida Sector 62,Apartment,1474,3,0,Semi-furnished,Standard,13940000,9457,₹1Cr–₹2Cr
+HP0364,Delhi NCR,Dwarka,Apartment,1383,2,14,Unfurnished,Standard,11920000,8619,₹1Cr–₹2Cr
+HP0365,Pune,Wakad,Apartment,1169,2,20,Furnished,Standard,9720000,8315,₹50L–₹1Cr
+HP0366,Bengaluru,HSR Layout,Apartment,810,2,21,Semi-furnished,Premium,9040000,11160,₹50L–₹1Cr
+HP0367,Mumbai,Navi Mumbai,Apartment,1178,3,9,Unfurnished,Standard,9060000,7691,₹50L–₹1Cr
+HP0368,Pune,Wagholi,Apartment,1138,3,6,Semi-furnished,Standard,7970000,7004,₹50L–₹1Cr
+HP0369,Bengaluru,HSR Layout,Apartment,1231,3,8,Semi-furnished,Basic,12520000,10171,₹1Cr–₹2Cr
+HP0370,Chennai,Anna Nagar,Apartment,2077,5,7,Semi-furnished,Basic,19090000,9191,₹1Cr–₹2Cr
+HP0371,Mumbai,Borivali,Apartment,930,2,9,Unfurnished,Standard,14350000,15430,₹1Cr–₹2Cr
+HP0372,Bengaluru,Whitefield,Apartment,1327,2,7,Unfurnished,Basic,11230000,8463,₹1Cr–₹2Cr
+HP0373,Bengaluru,Electronic City,Apartment,1599,3,11,Unfurnished,Premium,14430000,9024,₹1Cr–₹2Cr
+HP0374,Bengaluru,Yelahanka,Apartment,1191,2,1,Semi-furnished,Premium,9620000,8077,₹50L–₹1Cr
+HP0375,Delhi NCR,Gurugram Sector 56,Apartment,2132,4,7,Semi-furnished,Basic,22530000,10568,Above ₹2Cr
+HP0376,Delhi NCR,Noida Sector 62,Apartment,991,1,8,Unfurnished,Premium,9160000,9243,₹50L–₹1Cr
+HP0377,Chennai,Porur,Builder Floor,1286,2,3,Semi-furnished,Standard,7990000,6213,₹50L–₹1Cr
+HP0378,Bengaluru,Sarjapur,Builder Floor,815,2,22,Semi-furnished,Standard,6370000,7816,₹50L–₹1Cr
+HP0379,Bengaluru,Electronic City,Apartment,1002,2,17,Unfurnished,Premium,9250000,9232,₹50L–₹1Cr
+HP0380,Pune,Hinjawadi,Apartment,1255,2,23,Furnished,Standard,8690000,6924,₹50L–₹1Cr
+HP0381,Hyderabad,Kondapur,Builder Floor,1505,3,14,Semi-furnished,Basic,12450000,8272,₹1Cr–₹2Cr
+HP0382,Chennai,Anna Nagar,Apartment,1284,2,2,Semi-furnished,Basic,9850000,7671,₹50L–₹1Cr
+HP0383,Mumbai,Borivali,Apartment,1679,3,23,Semi-furnished,Standard,24440000,14556,Above ₹2Cr
+HP0384,Hyderabad,LB Nagar,Apartment,1110,2,11,Unfurnished,Premium,7850000,7072,₹50L–₹1Cr
+HP0385,Bengaluru,Sarjapur,Apartment,1010,3,17,Furnished,Standard,9650000,9554,₹50L–₹1Cr
+HP0386,Chennai,OMR,Apartment,2286,5,9,Semi-furnished,Standard,16860000,7375,₹1Cr–₹2Cr
+HP0387,Pune,Wakad,Apartment,1316,3,12,Semi-furnished,Basic,10940000,8313,₹1Cr–₹2Cr
+HP0388,Chennai,OMR,Apartment,848,1,12,Furnished,Premium,7520000,8868,₹50L–₹1Cr
+HP0389,Delhi NCR,Dwarka,Apartment,858,2,7,Furnished,Standard,8080000,9417,₹50L–₹1Cr
+HP0390,Mumbai,Mira Road,Apartment,754,2,14,Furnished,Standard,10990000,14576,₹1Cr–₹2Cr
+HP0391,Pune,Wagholi,Apartment,1543,3,19,Unfurnished,Standard,11200000,7259,₹1Cr–₹2Cr
+HP0392,Delhi NCR,Dwarka,Builder Floor,997,2,0,Unfurnished,Standard,8370000,8395,₹50L–₹1Cr
+HP0393,Hyderabad,Miyapur,Apartment,1203,2,3,Semi-furnished,Basic,5820000,4838,₹50L–₹1Cr
+HP0394,Pune,Kharadi,Apartment,1123,2,21,Semi-furnished,Standard,10410000,9270,₹1Cr–₹2Cr
+HP0395,Delhi NCR,Dwarka,Apartment,1457,3,14,Semi-furnished,Standard,12690000,8710,₹1Cr–₹2Cr
+HP0396,Hyderabad,LB Nagar,Builder Floor,794,2,25,Semi-furnished,Standard,5030000,6335,₹50L–₹1Cr
+HP0397,Mumbai,Mira Road,Apartment,698,1,15,Unfurnished,Premium,9420000,13496,₹50L–₹1Cr
+HP0398,Bengaluru,HSR Layout,Apartment,1244,2,16,Unfurnished,Standard,11580000,9309,₹1Cr–₹2Cr
+HP0399,Hyderabad,Miyapur,Apartment,1402,1,23,Semi-furnished,Standard,8030000,5728,₹50L–₹1Cr
+HP0400,Hyderabad,Kondapur,Builder Floor,1290,2,17,Unfurnished,Basic,8240000,6388,₹50L–₹1Cr
+HP0401,Bengaluru,Yelahanka,Builder Floor,810,1,8,Semi-furnished,Basic,6770000,8358,₹50L–₹1Cr
+HP0402,Chennai,Porur,Builder Floor,1435,2,13,Semi-furnished,Standard,9790000,6822,₹50L–₹1Cr
+HP0403,Mumbai,Mira Road,Apartment,838,2,6,Semi-furnished,Premium,10170000,12136,₹1Cr–₹2Cr
+HP0404,Delhi NCR,Dwarka,Apartment,931,2,8,Semi-furnished,Standard,7520000,8077,₹50L–₹1Cr
+HP0405,Chennai,OMR,Apartment,754,1,17,Semi-furnished,Basic,4810000,6379,Under ₹50L
+HP0406,Mumbai,Mira Road,Apartment,1696,4,3,Semi-furnished,Standard,19000000,11203,₹1Cr–₹2Cr
+HP0407,Bengaluru,Electronic City,Builder Floor,1416,2,17,Unfurnished,Standard,7880000,5565,₹50L–₹1Cr
+HP0408,Mumbai,Navi Mumbai,Apartment,1404,3,15,Semi-furnished,Premium,23100000,16453,Above ₹2Cr
+HP0409,Delhi NCR,Faridabad,Apartment,1674,3,8,Semi-furnished,Standard,13660000,8160,₹1Cr–₹2Cr
+HP0410,Chennai,OMR,Builder Floor,2331,5,1,Unfurnished,Premium,17190000,7375,₹1Cr–₹2Cr
+HP0411,Pune,Kharadi,Apartment,432,1,18,Semi-furnished,Basic,3670000,8495,Under ₹50L
+HP0412,Pune,Wakad,Apartment,840,2,21,Furnished,Standard,7380000,8786,₹50L–₹1Cr
+HP0413,Delhi NCR,Dwarka,Apartment,891,2,18,Unfurnished,Standard,7930000,8900,₹50L–₹1Cr
+HP0414,Chennai,Anna Nagar,Builder Floor,793,2,10,Semi-furnished,Standard,7190000,9067,₹50L–₹1Cr
+HP0415,Delhi NCR,Dwarka,Builder Floor,697,1,16,Furnished,Standard,4530000,6499,Under ₹50L
+HP0416,Bengaluru,Whitefield,Apartment,1024,1,10,Furnished,Standard,10650000,10400,₹1Cr–₹2Cr
+HP0417,Delhi NCR,Faridabad,Villa,639,1,9,Semi-furnished,Premium,6720000,10516,₹50L–₹1Cr
+HP0418,Mumbai,Mira Road,Builder Floor,1291,3,8,Semi-furnished,Basic,13760000,10658,₹1Cr–₹2Cr
+HP0419,Delhi NCR,Dwarka,Builder Floor,1172,2,5,Furnished,Premium,13390000,11425,₹1Cr–₹2Cr
+HP0420,Chennai,Tambaram,Builder Floor,1352,3,25,Semi-furnished,Standard,8130000,6013,₹50L–₹1Cr
+HP0421,Pune,Kharadi,Apartment,1363,3,17,Unfurnished,Standard,11620000,8525,₹1Cr–₹2Cr
+HP0422,Delhi NCR,Greater Noida,Builder Floor,1403,2,4,Unfurnished,Standard,11680000,8325,₹1Cr–₹2Cr
+HP0423,Delhi NCR,Dwarka,Apartment,993,2,22,Semi-furnished,Standard,9690000,9758,₹50L–₹1Cr
+HP0424,Delhi NCR,Greater Noida,Builder Floor,2041,4,3,Semi-furnished,Premium,17000000,8329,₹1Cr–₹2Cr
+HP0425,Pune,Hadapsar,Apartment,1248,3,15,Unfurnished,Premium,9570000,7668,₹50L–₹1Cr
+HP0426,Mumbai,Mira Road,Builder Floor,368,2,4,Unfurnished,Premium,3190000,8668,Under ₹50L
+HP0427,Bengaluru,Electronic City,Villa,729,1,9,Semi-furnished,Premium,7320000,10041,₹50L–₹1Cr
+HP0428,Mumbai,Mira Road,Apartment,419,1,17,Semi-furnished,Standard,4160000,9928,Under ₹50L
+HP0429,Delhi NCR,Faridabad,Villa,1157,3,25,Furnished,Standard,10280000,8885,₹1Cr–₹2Cr
+HP0430,Mumbai,Thane,Apartment,1099,2,25,Semi-furnished,Premium,15980000,14540,₹1Cr–₹2Cr
+HP0431,Chennai,Anna Nagar,Apartment,953,2,23,Furnished,Basic,8280000,8688,₹50L–₹1Cr
+HP0432,Mumbai,Borivali,Apartment,1995,3,6,Furnished,Premium,41120000,20612,Above ₹2Cr
+HP0433,Pune,Wakad,Builder Floor,1381,3,2,Unfurnished,Standard,11190000,8103,₹1Cr–₹2Cr
+HP0434,Mumbai,Andheri,Apartment,1455,2,23,Semi-furnished,Standard,29230000,20089,Above ₹2Cr
+HP0435,Delhi NCR,Noida Sector 62,Apartment,759,1,24,Unfurnished,Standard,6210000,8182,₹50L–₹1Cr
+HP0436,Delhi NCR,Gurugram Sector 56,Apartment,730,1,7,Furnished,Standard,7050000,9658,₹50L–₹1Cr
+HP0437,Delhi NCR,Greater Noida,Apartment,1165,2,0,Unfurnished,Basic,7440000,6386,₹50L–₹1Cr
+HP0438,Hyderabad,LB Nagar,Apartment,1223,3,16,Semi-furnished,Standard,8240000,6738,₹50L–₹1Cr
+HP0439,Pune,Wakad,Builder Floor,370,1,1,Furnished,Standard,3760000,10162,Under ₹50L
+HP0440,Pune,Wagholi,Builder Floor,1074,2,1,Unfurnished,Standard,6230000,5801,₹50L–₹1Cr
+HP0441,Mumbai,Andheri,Builder Floor,1156,2,24,Furnished,Standard,18460000,15969,₹1Cr–₹2Cr
+HP0442,Delhi NCR,Faridabad,Apartment,1060,1,12,Unfurnished,Standard,7180000,6774,₹50L–₹1Cr
+HP0443,Pune,Hadapsar,Villa,808,1,2,Semi-furnished,Standard,7310000,9047,₹50L–₹1Cr
+HP0444,Delhi NCR,Gurugram Sector 56,Apartment,923,2,17,Semi-furnished,Premium,11190000,12124,₹1Cr–₹2Cr
+HP0445,Bengaluru,HSR Layout,Apartment,1076,3,9,Semi-furnished,Basic,11690000,10864,₹1Cr–₹2Cr
+HP0446,Pune,Kharadi,Apartment,1188,2,13,Semi-furnished,Standard,12490000,10513,₹1Cr–₹2Cr
+HP0447,Chennai,Anna Nagar,Apartment,1404,4,23,Furnished,Basic,10810000,7699,₹1Cr–₹2Cr
+HP0448,Pune,Wakad,Apartment,1604,3,6,Unfurnished,Standard,15000000,9352,₹1Cr–₹2Cr
+HP0449,Delhi NCR,Noida Sector 62,Builder Floor,1026,1,16,Semi-furnished,Standard,7450000,7261,₹50L–₹1Cr
+HP0450,Pune,Wakad,Apartment,958,2,21,Furnished,Standard,6860000,7161,₹50L–₹1Cr
+HP0451,Delhi NCR,Dwarka,Apartment,1334,4,11,Semi-furnished,Standard,10540000,7901,₹1Cr–₹2Cr
+HP0452,Mumbai,Navi Mumbai,Apartment,1407,3,25,Unfurnished,Standard,16880000,11997,₹1Cr–₹2Cr
+HP0453,Pune,Hinjawadi,Villa,968,2,11,Furnished,Basic,8830000,9122,₹50L–₹1Cr
+HP0454,Delhi NCR,Dwarka,Apartment,1482,2,11,Unfurnished,Standard,11950000,8063,₹1Cr–₹2Cr
+HP0455,Delhi NCR,Faridabad,Apartment,1561,2,22,Semi-furnished,Standard,10120000,6483,₹1Cr–₹2Cr
+HP0456,Delhi NCR,Dwarka,Apartment,1693,4,16,Semi-furnished,Standard,14760000,8718,₹1Cr–₹2Cr
+HP0457,Chennai,Porur,Apartment,1897,4,22,Semi-furnished,Standard,13370000,7048,₹1Cr–₹2Cr
+HP0458,Hyderabad,Miyapur,Apartment,786,1,20,Unfurnished,Standard,4210000,5356,Under ₹50L
+HP0459,Mumbai,Borivali,Apartment,1156,2,18,Unfurnished,Standard,13610000,11773,₹1Cr–₹2Cr
+HP0460,Pune,Kharadi,Apartment,1155,2,6,Semi-furnished,Standard,9340000,8087,₹50L–₹1Cr
+HP0461,Hyderabad,Gachibowli,Apartment,1109,3,10,Unfurnished,Standard,8690000,7836,₹50L–₹1Cr
+HP0462,Delhi NCR,Greater Noida,Apartment,877,2,22,Semi-furnished,Basic,6330000,7218,₹50L–₹1Cr
+HP0463,Chennai,Anna Nagar,Apartment,526,2,16,Semi-furnished,Standard,4460000,8479,Under ₹50L
+HP0464,Bengaluru,Yelahanka,Builder Floor,1189,2,7,Semi-furnished,Premium,9430000,7931,₹50L–₹1Cr
+HP0465,Hyderabad,Gachibowli,Apartment,827,2,8,Unfurnished,Standard,8090000,9782,₹50L–₹1Cr
+HP0466,Pune,Hinjawadi,Apartment,1186,3,20,Unfurnished,Standard,6580000,5548,₹50L–₹1Cr
+HP0467,Pune,Wakad,Apartment,817,1,4,Furnished,Basic,8440000,10330,₹50L–₹1Cr
+HP0468,Chennai,OMR,Apartment,688,3,2,Semi-furnished,Premium,6760000,9826,₹50L–₹1Cr
+HP0469,Delhi NCR,Greater Noida,Builder Floor,1248,3,19,Unfurnished,Basic,7400000,5929,₹50L–₹1Cr
+HP0470,Hyderabad,Kondapur,Apartment,1213,3,7,Unfurnished,Standard,7690000,6340,₹50L–₹1Cr
+HP0471,Bengaluru,Electronic City,Apartment,1393,3,19,Unfurnished,Premium,13850000,9943,₹1Cr–₹2Cr
+HP0472,Hyderabad,LB Nagar,Apartment,2068,5,13,Furnished,Standard,16960000,8201,₹1Cr–₹2Cr
+HP0473,Delhi NCR,Greater Noida,Apartment,1266,3,25,Unfurnished,Basic,7080000,5592,₹50L–₹1Cr
+HP0474,Delhi NCR,Noida Sector 62,Villa,1354,2,13,Unfurnished,Standard,15280000,11285,₹1Cr–₹2Cr
+HP0475,Bengaluru,Electronic City,Apartment,697,2,22,Semi-furnished,Standard,5480000,7862,₹50L–₹1Cr
+HP0476,Bengaluru,HSR Layout,Apartment,609,1,22,Unfurnished,Basic,6130000,10066,₹50L–₹1Cr
+HP0477,Bengaluru,Yelahanka,Builder Floor,1815,4,5,Unfurnished,Standard,12350000,6804,₹1Cr–₹2Cr
+HP0478,Pune,Wagholi,Builder Floor,762,1,25,Furnished,Standard,5130000,6732,₹50L–₹1Cr
+HP0479,Pune,Wagholi,Apartment,712,2,19,Semi-furnished,Standard,3900000,5478,Under ₹50L
+HP0480,Bengaluru,Sarjapur,Apartment,1134,2,2,Unfurnished,Standard,10810000,9533,₹1Cr–₹2Cr
+HP0481,Bengaluru,Whitefield,Apartment,1112,2,0,Semi-furnished,Premium,12980000,11673,₹1Cr–₹2Cr
+HP0482,Delhi NCR,Noida Sector 62,Builder Floor,771,1,7,Unfurnished,Standard,6890000,8936,₹50L–₹1Cr
+HP0483,Hyderabad,Kompally,Builder Floor,1022,3,0,Unfurnished,Standard,6280000,6145,₹50L–₹1Cr
+HP0484,Bengaluru,Whitefield,Builder Floor,1666,5,9,Semi-furnished,Standard,15490000,9298,₹1Cr–₹2Cr
+HP0485,Delhi NCR,Noida Sector 62,Builder Floor,811,2,25,Semi-furnished,Basic,5460000,6732,₹50L–₹1Cr
+HP0486,Bengaluru,Whitefield,Apartment,565,1,12,Semi-furnished,Standard,6000000,10619,₹50L–₹1Cr
+HP0487,Hyderabad,LB Nagar,Apartment,1546,3,0,Furnished,Standard,15490000,10019,₹1Cr–₹2Cr
+HP0488,Bengaluru,Whitefield,Apartment,1357,3,12,Unfurnished,Standard,11540000,8504,₹1Cr–₹2Cr
+HP0489,Hyderabad,Gachibowli,Builder Floor,889,2,5,Furnished,Premium,10360000,11654,₹1Cr–₹2Cr
+HP0490,Hyderabad,Gachibowli,Apartment,485,1,22,Semi-furnished,Premium,4720000,9732,Under ₹50L
+HP0491,Pune,Hinjawadi,Apartment,837,2,2,Unfurnished,Standard,5610000,6703,₹50L–₹1Cr
+HP0492,Pune,Kharadi,Apartment,1127,2,20,Furnished,Standard,8830000,7835,₹50L–₹1Cr
+HP0493,Pune,Wakad,Builder Floor,1640,3,11,Unfurnished,Standard,10630000,6482,₹1Cr–₹2Cr
+HP0494,Bengaluru,Sarjapur,Builder Floor,715,1,0,Semi-furnished,Standard,5970000,8350,₹50L–₹1Cr
+HP0495,Mumbai,Navi Mumbai,Builder Floor,1115,3,17,Semi-furnished,Standard,10830000,9713,₹1Cr–₹2Cr
+HP0496,Hyderabad,Kompally,Apartment,1434,4,11,Unfurnished,Premium,11310000,7887,₹1Cr–₹2Cr
+HP0497,Bengaluru,Yelahanka,Builder Floor,350,1,20,Furnished,Premium,3180000,9086,Under ₹50L
+HP0498,Pune,Hadapsar,Builder Floor,1584,4,16,Unfurnished,Standard,10670000,6736,₹1Cr–₹2Cr
+HP0499,Bengaluru,Yelahanka,Builder Floor,653,1,20,Furnished,Premium,4190000,6417,Under ₹50L
+HP0500,Hyderabad,Kondapur,Builder Floor,1289,3,11,Unfurnished,Premium,8240000,6393,₹50L–₹1Cr
+HP0501,Pune,Kharadi,Builder Floor,1254,2,0,Unfurnished,Standard,11440000,9123,₹1Cr–₹2Cr
+HP0502,Mumbai,Mira Road,Villa,1606,3,3,Semi-furnished,Premium,34020000,21183,Above ₹2Cr
+HP0503,Chennai,Anna Nagar,Apartment,1381,3,11,Furnished,Basic,10990000,7958,₹1Cr–₹2Cr
+HP0504,Hyderabad,Miyapur,Apartment,350,1,10,Unfurnished,Basic,2160000,6171,Under ₹50L
+HP0505,Hyderabad,Miyapur,Apartment,820,1,20,Furnished,Standard,5090000,6207,₹50L–₹1Cr
+HP0506,Mumbai,Mira Road,Builder Floor,1208,2,10,Unfurnished,Standard,13760000,11391,₹1Cr–₹2Cr
+HP0507,Bengaluru,Yelahanka,Builder Floor,1068,1,22,Semi-furnished,Standard,8610000,8062,₹50L–₹1Cr
+HP0508,Mumbai,Mira Road,Apartment,1351,3,4,Unfurnished,Premium,17560000,12998,₹1Cr–₹2Cr
+HP0509,Hyderabad,Gachibowli,Apartment,1482,4,10,Unfurnished,Standard,11430000,7713,₹1Cr–₹2Cr
+HP0510,Delhi NCR,Noida Sector 62,Builder Floor,1406,4,19,Furnished,Standard,15260000,10853,₹1Cr–₹2Cr
+HP0511,Delhi NCR,Dwarka,Builder Floor,1060,1,3,Semi-furnished,Standard,10050000,9481,₹1Cr–₹2Cr
+HP0512,Mumbai,Thane,Villa,375,2,8,Semi-furnished,Basic,6570000,17520,₹50L–₹1Cr
+HP0513,Delhi NCR,Gurugram Sector 56,Apartment,959,3,19,Semi-furnished,Standard,8560000,8926,₹50L–₹1Cr
+HP0514,Bengaluru,Electronic City,Builder Floor,1325,2,15,Semi-furnished,Standard,11430000,8626,₹1Cr–₹2Cr
+HP0515,Bengaluru,HSR Layout,Builder Floor,692,1,20,Semi-furnished,Premium,7920000,11445,₹50L–₹1Cr
+HP0516,Delhi NCR,Gurugram Sector 56,Apartment,1415,4,13,Furnished,Standard,16430000,11611,₹1Cr–₹2Cr
+HP0517,Bengaluru,Yelahanka,Apartment,1532,3,22,Semi-furnished,Basic,10390000,6782,₹1Cr–₹2Cr
+HP0518,Pune,Wagholi,Villa,1203,2,22,Semi-furnished,Basic,7680000,6384,₹50L–₹1Cr
+HP0519,Delhi NCR,Greater Noida,Apartment,350,1,25,Semi-furnished,Basic,2170000,6200,Under ₹50L
+HP0520,Mumbai,Navi Mumbai,Apartment,613,1,3,Semi-furnished,Premium,9580000,15628,₹50L–₹1Cr
+HP0521,Mumbai,Navi Mumbai,Builder Floor,1942,4,15,Semi-furnished,Standard,28670000,14763,Above ₹2Cr
+HP0522,Bengaluru,Yelahanka,Builder Floor,920,3,2,Semi-furnished,Standard,7190000,7815,₹50L–₹1Cr
+HP0523,Delhi NCR,Dwarka,Apartment,350,1,5,Semi-furnished,Basic,2540000,7257,Under ₹50L
+HP0524,Pune,Kharadi,Builder Floor,1669,3,7,Semi-furnished,Premium,13880000,8316,₹1Cr–₹2Cr
+HP0525,Delhi NCR,Gurugram Sector 56,Apartment,1156,3,16,Furnished,Basic,9120000,7889,₹50L–₹1Cr
+HP0526,Bengaluru,Whitefield,Builder Floor,1614,4,11,Furnished,Standard,17890000,11084,₹1Cr–₹2Cr
+HP0527,Chennai,Tambaram,Apartment,1266,3,22,Furnished,Standard,6900000,5450,₹50L–₹1Cr
+HP0528,Chennai,Velachery,Builder Floor,1343,3,7,Semi-furnished,Standard,10810000,8049,₹1Cr–₹2Cr
+HP0529,Mumbai,Thane,Builder Floor,1302,3,16,Semi-furnished,Standard,17410000,13372,₹1Cr–₹2Cr
+HP0530,Bengaluru,Yelahanka,Apartment,1443,3,19,Unfurnished,Standard,9970000,6909,₹50L–₹1Cr
+HP0531,Pune,Hinjawadi,Apartment,2107,5,25,Semi-furnished,Standard,13600000,6455,₹1Cr–₹2Cr
+HP0532,Pune,Hadapsar,Builder Floor,1558,3,6,Unfurnished,Premium,12820000,8228,₹1Cr–₹2Cr
+HP0533,Bengaluru,Whitefield,Apartment,486,1,19,Unfurnished,Standard,2850000,5864,Under ₹50L
+HP0534,Pune,Kharadi,Apartment,1338,2,2,Furnished,Premium,15520000,11599,₹1Cr–₹2Cr
+HP0535,Delhi NCR,Greater Noida,Apartment,1629,3,14,Furnished,Standard,13540000,8312,₹1Cr–₹2Cr
+HP0536,Delhi NCR,Noida Sector 62,Villa,1655,3,10,Semi-furnished,Standard,21750000,13142,Above ₹2Cr
+HP0537,Hyderabad,Miyapur,Apartment,971,2,24,Unfurnished,Standard,6450000,6643,₹50L–₹1Cr
+HP0538,Delhi NCR,Faridabad,Apartment,1639,4,20,Semi-furnished,Standard,9550000,5827,₹50L–₹1Cr
+HP0539,Delhi NCR,Greater Noida,Villa,1540,3,24,Semi-furnished,Basic,10860000,7052,₹1Cr–₹2Cr
+HP0540,Mumbai,Thane,Apartment,2230,5,22,Furnished,Standard,25700000,11525,Above ₹2Cr
+HP0541,Chennai,Tambaram,Apartment,835,2,10,Furnished,Standard,6770000,8108,₹50L–₹1Cr
+HP0542,Hyderabad,LB Nagar,Apartment,937,2,19,Unfurnished,Standard,6830000,7289,₹50L–₹1Cr
+HP0543,Mumbai,Borivali,Apartment,1021,2,0,Unfurnished,Standard,15000000,14691,₹1Cr–₹2Cr
+HP0544,Chennai,OMR,Apartment,944,2,14,Unfurnished,Premium,7060000,7479,₹50L–₹1Cr
+HP0545,Delhi NCR,Greater Noida,Builder Floor,776,2,1,Unfurnished,Standard,6490000,8363,₹50L–₹1Cr
+HP0546,Hyderabad,Gachibowli,Apartment,350,1,18,Semi-furnished,Standard,3400000,9714,Under ₹50L
+HP0547,Bengaluru,HSR Layout,Builder Floor,967,1,25,Unfurnished,Basic,9100000,9411,₹50L–₹1Cr
+HP0548,Delhi NCR,Gurugram Sector 56,Apartment,1305,3,17,Unfurnished,Premium,14290000,10950,₹1Cr–₹2Cr
+HP0549,Mumbai,Andheri,Apartment,943,3,21,Unfurnished,Standard,13580000,14401,₹1Cr–₹2Cr
+HP0550,Bengaluru,HSR Layout,Apartment,1963,4,6,Unfurnished,Standard,22510000,11467,Above ₹2Cr
+HP0551,Hyderabad,Gachibowli,Apartment,1156,3,25,Semi-furnished,Standard,10270000,8884,₹1Cr–₹2Cr
+HP0552,Delhi NCR,Gurugram Sector 56,Builder Floor,1692,4,14,Unfurnished,Standard,15160000,8960,₹1Cr–₹2Cr
+HP0553,Delhi NCR,Greater Noida,Apartment,1260,2,17,Furnished,Standard,9360000,7429,₹50L–₹1Cr
+HP0554,Chennai,Porur,Apartment,1497,3,20,Unfurnished,Standard,10690000,7141,₹1Cr–₹2Cr
+HP0555,Delhi NCR,Noida Sector 62,Apartment,1267,2,16,Unfurnished,Premium,14320000,11302,₹1Cr–₹2Cr
+HP0556,Bengaluru,Sarjapur,Builder Floor,1725,3,8,Unfurnished,Basic,11910000,6904,₹1Cr–₹2Cr
+HP0557,Bengaluru,Whitefield,Apartment,1173,3,15,Semi-furnished,Basic,9940000,8474,₹50L–₹1Cr
+HP0558,Hyderabad,Kompally,Builder Floor,1358,3,17,Unfurnished,Standard,7950000,5854,₹50L–₹1Cr
+HP0559,Hyderabad,Kompally,Apartment,1304,3,22,Semi-furnished,Standard,8220000,6304,₹50L–₹1Cr
+HP0560,Hyderabad,Kompally,Apartment,1029,2,12,Unfurnished,Standard,5780000,5617,₹50L–₹1Cr
+HP0561,Delhi NCR,Greater Noida,Builder Floor,1320,3,13,Furnished,Standard,12490000,9462,₹1Cr–₹2Cr
+HP0562,Bengaluru,HSR Layout,Apartment,2088,4,13,Unfurnished,Standard,22040000,10556,Above ₹2Cr
+HP0563,Mumbai,Mira Road,Apartment,1036,3,2,Semi-furnished,Standard,14370000,13871,₹1Cr–₹2Cr
+HP0564,Pune,Hinjawadi,Villa,1326,2,2,Furnished,Standard,14730000,11109,₹1Cr–₹2Cr
+HP0565,Pune,Hadapsar,Apartment,1678,4,0,Unfurnished,Premium,13710000,8170,₹1Cr–₹2Cr
+HP0566,Pune,Kharadi,Apartment,1629,3,17,Unfurnished,Standard,13610000,8355,₹1Cr–₹2Cr
+HP0567,Mumbai,Navi Mumbai,Apartment,1155,2,10,Furnished,Standard,15080000,13056,₹1Cr–₹2Cr
+HP0568,Delhi NCR,Noida Sector 62,Apartment,350,1,22,Unfurnished,Standard,2770000,7914,Under ₹50L
+HP0569,Bengaluru,Yelahanka,Builder Floor,1367,4,18,Unfurnished,Standard,7630000,5582,₹50L–₹1Cr
+HP0570,Hyderabad,Miyapur,Apartment,350,1,3,Semi-furnished,Standard,2570000,7343,Under ₹50L
+HP0571,Bengaluru,Yelahanka,Villa,1767,3,2,Unfurnished,Premium,19050000,10781,₹1Cr–₹2Cr
+HP0572,Mumbai,Thane,Builder Floor,1221,2,9,Furnished,Basic,16290000,13342,₹1Cr–₹2Cr
+HP0573,Hyderabad,Kompally,Villa,1570,3,23,Semi-furnished,Premium,12130000,7726,₹1Cr–₹2Cr
+HP0574,Mumbai,Mira Road,Builder Floor,771,2,1,Semi-furnished,Basic,9850000,12776,₹50L–₹1Cr
+HP0575,Mumbai,Thane,Villa,498,1,4,Unfurnished,Premium,7820000,15703,₹50L–₹1Cr
+HP0576,Hyderabad,Kompally,Apartment,1260,3,0,Semi-furnished,Basic,8150000,6468,₹50L–₹1Cr
+HP0577,Chennai,Porur,Apartment,1136,3,10,Semi-furnished,Premium,9850000,8671,₹50L–₹1Cr
+HP0578,Hyderabad,LB Nagar,Apartment,944,2,25,Unfurnished,Standard,4620000,4894,Under ₹50L
+HP0579,Mumbai,Navi Mumbai,Builder Floor,1186,2,17,Furnished,Basic,16820000,14182,₹1Cr–₹2Cr
+HP0580,Bengaluru,HSR Layout,Apartment,2312,5,12,Semi-furnished,Standard,19870000,8594,₹1Cr–₹2Cr
+HP0581,Hyderabad,Miyapur,Builder Floor,1501,3,3,Semi-furnished,Standard,9680000,6449,₹50L–₹1Cr
+HP0582,Hyderabad,Gachibowli,Apartment,1591,4,9,Unfurnished,Standard,11580000,7278,₹1Cr–₹2Cr
+HP0583,Delhi NCR,Greater Noida,Builder Floor,1504,3,13,Unfurnished,Standard,11730000,7799,₹1Cr–₹2Cr
+HP0584,Bengaluru,Sarjapur,Apartment,1771,4,7,Semi-furnished,Standard,13880000,7837,₹1Cr–₹2Cr
+HP0585,Chennai,Tambaram,Villa,1070,2,18,Semi-furnished,Standard,6040000,5645,₹50L–₹1Cr
+HP0586,Pune,Hadapsar,Apartment,350,1,25,Semi-furnished,Standard,2480000,7086,Under ₹50L
+HP0587,Delhi NCR,Faridabad,Apartment,1071,2,5,Unfurnished,Premium,8230000,7684,₹50L–₹1Cr
+HP0588,Bengaluru,Yelahanka,Builder Floor,1491,3,6,Furnished,Standard,10410000,6982,₹1Cr–₹2Cr
+HP0589,Delhi NCR,Greater Noida,Builder Floor,743,1,3,Unfurnished,Basic,5150000,6931,₹50L–₹1Cr
+HP0590,Delhi NCR,Gurugram Sector 56,Builder Floor,1076,3,18,Unfurnished,Standard,7310000,6794,₹50L–₹1Cr
+HP0591,Chennai,Porur,Villa,859,2,12,Semi-furnished,Basic,5760000,6705,₹50L–₹1Cr
+HP0592,Hyderabad,Miyapur,Apartment,1781,3,7,Unfurnished,Standard,10250000,5755,₹1Cr–₹2Cr
+HP0593,Bengaluru,Whitefield,Builder Floor,1465,3,5,Unfurnished,Standard,14840000,10130,₹1Cr–₹2Cr
+HP0594,Hyderabad,LB Nagar,Apartment,1424,3,1,Unfurnished,Standard,11990000,8420,₹1Cr–₹2Cr
+HP0595,Delhi NCR,Faridabad,Apartment,1411,2,12,Furnished,Basic,11780000,8349,₹1Cr–₹2Cr
+HP0596,Bengaluru,Yelahanka,Apartment,1134,3,17,Unfurnished,Standard,7860000,6931,₹50L–₹1Cr
+HP0597,Pune,Wakad,Apartment,1233,2,6,Semi-furnished,Standard,7600000,6164,₹50L–₹1Cr
+HP0598,Pune,Wakad,Apartment,652,2,0,Furnished,Premium,7520000,11534,₹50L–₹1Cr
+HP0599,Chennai,Porur,Builder Floor,350,1,12,Semi-furnished,Standard,2820000,8057,Under ₹50L
+HP0600,Pune,Hadapsar,Apartment,1213,2,17,Semi-furnished,Standard,10250000,8450,₹1Cr–₹2Cr
+HP0601,Hyderabad,Miyapur,Villa,1286,3,8,Semi-furnished,Standard,10470000,8142,₹1Cr–₹2Cr
+HP0602,Mumbai,Borivali,Apartment,1658,4,6,Semi-furnished,Premium,23020000,13884,Above ₹2Cr
+HP0603,Chennai,Anna Nagar,Apartment,1810,3,4,Semi-furnished,Basic,14120000,7801,₹1Cr–₹2Cr
+HP0604,Pune,Wagholi,Builder Floor,1809,4,19,Furnished,Standard,15070000,8331,₹1Cr–₹2Cr
+HP0605,Chennai,Tambaram,Apartment,731,2,22,Semi-furnished,Premium,3940000,5390,Under ₹50L
+HP0606,Mumbai,Navi Mumbai,Apartment,1002,1,20,Semi-furnished,Standard,11400000,11377,₹1Cr–₹2Cr
+HP0607,Mumbai,Andheri,Builder Floor,1352,3,13,Unfurnished,Standard,23150000,17123,Above ₹2Cr
+HP0608,Delhi NCR,Gurugram Sector 56,Apartment,2213,5,18,Furnished,Basic,20610000,9313,Above ₹2Cr
+HP0609,Pune,Hadapsar,Apartment,1772,5,10,Unfurnished,Basic,10140000,5722,₹1Cr–₹2Cr
+HP0610,Hyderabad,LB Nagar,Builder Floor,1620,4,0,Furnished,Standard,15810000,9759,₹1Cr–₹2Cr
+HP0611,Hyderabad,Kondapur,Apartment,987,1,9,Unfurnished,Standard,7950000,8055,₹50L–₹1Cr
+HP0612,Pune,Kharadi,Builder Floor,779,2,18,Semi-furnished,Standard,6430000,8254,₹50L–₹1Cr
+HP0613,Chennai,OMR,Builder Floor,1481,4,16,Furnished,Basic,8540000,5766,₹50L–₹1Cr
+HP0614,Chennai,Tambaram,Apartment,688,2,25,Semi-furnished,Basic,4480000,6512,Under ₹50L
+HP0615,Bengaluru,HSR Layout,Apartment,1050,3,25,Unfurnished,Standard,9690000,9229,₹50L–₹1Cr
+HP0616,Pune,Kharadi,Apartment,1102,2,6,Furnished,Standard,13530000,12278,₹1Cr–₹2Cr
+HP0617,Pune,Kharadi,Apartment,1819,4,0,Semi-furnished,Basic,18540000,10192,₹1Cr–₹2Cr
+HP0618,Bengaluru,Electronic City,Apartment,1001,2,7,Unfurnished,Basic,6500000,6494,₹50L–₹1Cr
+HP0619,Delhi NCR,Gurugram Sector 56,Villa,350,1,22,Semi-furnished,Standard,3690000,10543,Under ₹50L
+HP0620,Delhi NCR,Faridabad,Apartment,1362,3,21,Semi-furnished,Basic,10180000,7474,₹1Cr–₹2Cr
+HP0621,Mumbai,Navi Mumbai,Builder Floor,856,2,2,Semi-furnished,Standard,14460000,16893,₹1Cr–₹2Cr
+HP0622,Hyderabad,Gachibowli,Apartment,1168,3,4,Unfurnished,Basic,7270000,6224,₹50L–₹1Cr
+HP0623,Chennai,Velachery,Apartment,1114,2,14,Semi-furnished,Standard,9090000,8160,₹50L–₹1Cr
+HP0624,Hyderabad,Gachibowli,Apartment,1035,3,17,Furnished,Standard,9500000,9179,₹50L–₹1Cr
+HP0625,Chennai,Velachery,Apartment,1482,4,25,Unfurnished,Premium,9710000,6552,₹50L–₹1Cr
+HP0626,Bengaluru,Yelahanka,Villa,506,1,19,Semi-furnished,Premium,5110000,10099,₹50L–₹1Cr
+HP0627,Mumbai,Thane,Apartment,933,2,5,Semi-furnished,Standard,11380000,12197,₹1Cr–₹2Cr
+HP0628,Delhi NCR,Faridabad,Apartment,1437,3,0,Furnished,Basic,10770000,7495,₹1Cr–₹2Cr
+HP0629,Hyderabad,Kondapur,Apartment,892,3,16,Semi-furnished,Standard,6260000,7018,₹50L–₹1Cr
+HP0630,Mumbai,Mira Road,Apartment,474,1,14,Furnished,Standard,5870000,12384,₹50L–₹1Cr
+HP0631,Chennai,Tambaram,Builder Floor,1431,3,23,Unfurnished,Basic,6860000,4794,₹50L–₹1Cr
+HP0632,Mumbai,Navi Mumbai,Builder Floor,1622,3,14,Unfurnished,Standard,17840000,10999,₹1Cr–₹2Cr
+HP0633,Delhi NCR,Gurugram Sector 56,Builder Floor,1131,2,13,Furnished,Standard,14390000,12723,₹1Cr–₹2Cr
+HP0634,Bengaluru,Whitefield,Apartment,350,1,7,Furnished,Basic,3720000,10629,Under ₹50L
+HP0635,Delhi NCR,Dwarka,Apartment,1447,4,2,Semi-furnished,Standard,17200000,11887,₹1Cr–₹2Cr
+HP0636,Delhi NCR,Greater Noida,Builder Floor,453,2,22,Semi-furnished,Standard,2960000,6534,Under ₹50L
+HP0637,Pune,Wagholi,Apartment,1280,3,21,Semi-furnished,Standard,7540000,5891,₹50L–₹1Cr
+HP0638,Pune,Hinjawadi,Builder Floor,777,1,4,Unfurnished,Premium,6770000,8713,₹50L–₹1Cr
+HP0639,Mumbai,Navi Mumbai,Apartment,663,3,18,Furnished,Basic,8280000,12489,₹50L–₹1Cr
+HP0640,Mumbai,Thane,Apartment,964,2,9,Furnished,Basic,13420000,13921,₹1Cr–₹2Cr
+HP0641,Pune,Wakad,Builder Floor,1073,2,11,Semi-furnished,Standard,9530000,8882,₹50L–₹1Cr
+HP0642,Mumbai,Navi Mumbai,Apartment,879,1,22,Unfurnished,Standard,9160000,10421,₹50L–₹1Cr
+HP0643,Delhi NCR,Noida Sector 62,Villa,1397,4,21,Unfurnished,Standard,14550000,10415,₹1Cr–₹2Cr
+HP0644,Bengaluru,HSR Layout,Apartment,963,3,4,Unfurnished,Basic,10080000,10467,₹1Cr–₹2Cr
+HP0645,Pune,Hinjawadi,Apartment,1562,5,7,Semi-furnished,Premium,13940000,8924,₹1Cr–₹2Cr
+HP0646,Mumbai,Mira Road,Apartment,1268,2,21,Semi-furnished,Standard,16190000,12768,₹1Cr–₹2Cr
+HP0647,Delhi NCR,Faridabad,Apartment,857,3,23,Unfurnished,Standard,6360000,7421,₹50L–₹1Cr
+HP0648,Hyderabad,Miyapur,Apartment,786,2,2,Semi-furnished,Standard,5260000,6692,₹50L–₹1Cr
+HP0649,Pune,Hinjawadi,Apartment,458,1,21,Furnished,Premium,3160000,6900,Under ₹50L
+HP0650,Delhi NCR,Faridabad,Apartment,1272,2,12,Unfurnished,Standard,11010000,8656,₹1Cr–₹2Cr
+HP0651,Bengaluru,Sarjapur,Builder Floor,1001,3,15,Semi-furnished,Premium,7680000,7672,₹50L–₹1Cr
+HP0652,Chennai,OMR,Apartment,350,1,1,Semi-furnished,Basic,2020000,5771,Under ₹50L
+HP0653,Pune,Hadapsar,Apartment,925,2,17,Unfurnished,Standard,6840000,7395,₹50L–₹1Cr
+HP0654,Bengaluru,Electronic City,Apartment,772,2,17,Semi-furnished,Premium,7760000,10052,₹50L–₹1Cr
+HP0655,Mumbai,Borivali,Builder Floor,1812,3,17,Semi-furnished,Standard,24210000,13361,Above ₹2Cr
+HP0656,Bengaluru,HSR Layout,Apartment,435,1,20,Unfurnished,Standard,4670000,10736,Under ₹50L
+HP0657,Mumbai,Mira Road,Apartment,545,1,24,Unfurnished,Premium,4930000,9046,Under ₹50L
+HP0658,Bengaluru,Whitefield,Apartment,1616,2,22,Furnished,Basic,13820000,8552,₹1Cr–₹2Cr
+HP0659,Hyderabad,Kondapur,Apartment,1720,4,19,Unfurnished,Standard,9530000,5541,₹50L–₹1Cr
+HP0660,Bengaluru,Electronic City,Apartment,837,2,25,Semi-furnished,Premium,7290000,8710,₹50L–₹1Cr
+HP0661,Bengaluru,Electronic City,Apartment,885,1,17,Semi-furnished,Premium,6060000,6847,₹50L–₹1Cr
+HP0662,Mumbai,Navi Mumbai,Villa,1409,3,17,Furnished,Premium,23150000,16430,Above ₹2Cr
+HP0663,Delhi NCR,Noida Sector 62,Apartment,350,1,14,Semi-furnished,Premium,3770000,10771,Under ₹50L
+HP0664,Delhi NCR,Dwarka,Apartment,368,1,19,Furnished,Basic,3650000,9918,Under ₹50L
+HP0665,Bengaluru,Yelahanka,Apartment,1032,2,1,Semi-furnished,Premium,9420000,9128,₹50L–₹1Cr
+HP0666,Pune,Kharadi,Apartment,1801,3,13,Semi-furnished,Standard,17750000,9856,₹1Cr–₹2Cr
+HP0667,Mumbai,Mira Road,Apartment,967,3,11,Semi-furnished,Standard,12690000,13123,₹1Cr–₹2Cr
+HP0668,Chennai,Tambaram,Apartment,1192,2,23,Semi-furnished,Standard,6690000,5612,₹50L–₹1Cr
+HP0669,Bengaluru,Whitefield,Apartment,1626,4,1,Semi-furnished,Premium,16430000,10105,₹1Cr–₹2Cr
+HP0670,Bengaluru,Whitefield,Builder Floor,2035,4,16,Unfurnished,Standard,18720000,9199,₹1Cr–₹2Cr
+HP0671,Delhi NCR,Gurugram Sector 56,Apartment,908,1,4,Semi-furnished,Premium,11700000,12885,₹1Cr–₹2Cr
+HP0672,Hyderabad,Kompally,Builder Floor,1143,3,22,Semi-furnished,Basic,6730000,5888,₹50L–₹1Cr
+HP0673,Chennai,Velachery,Apartment,1915,4,22,Unfurnished,Basic,12470000,6512,₹1Cr–₹2Cr
+HP0674,Pune,Hadapsar,Apartment,511,1,6,Unfurnished,Standard,3260000,6380,Under ₹50L
+HP0675,Hyderabad,Kompally,Villa,1582,4,22,Semi-furnished,Basic,11080000,7004,₹1Cr–₹2Cr
+HP0676,Bengaluru,Yelahanka,Builder Floor,722,1,12,Semi-furnished,Standard,5430000,7521,₹50L–₹1Cr
+HP0677,Chennai,OMR,Apartment,1193,2,25,Furnished,Standard,7910000,6630,₹50L–₹1Cr
+HP0678,Hyderabad,LB Nagar,Builder Floor,1048,2,18,Semi-furnished,Standard,6820000,6508,₹50L–₹1Cr
+HP0679,Delhi NCR,Noida Sector 62,Apartment,748,1,0,Furnished,Basic,6810000,9104,₹50L–₹1Cr
+HP0680,Bengaluru,HSR Layout,Apartment,737,1,5,Semi-furnished,Basic,8440000,11452,₹50L–₹1Cr
+HP0681,Delhi NCR,Gurugram Sector 56,Builder Floor,1266,3,10,Unfurnished,Standard,9890000,7812,₹50L–₹1Cr
+HP0682,Delhi NCR,Greater Noida,Builder Floor,1568,3,5,Furnished,Standard,11220000,7156,₹1Cr–₹2Cr
+HP0683,Delhi NCR,Noida Sector 62,Apartment,1096,2,3,Unfurnished,Basic,8850000,8075,₹50L–₹1Cr
+HP0684,Hyderabad,Kondapur,Apartment,1179,2,25,Semi-furnished,Standard,10260000,8702,₹1Cr–₹2Cr
+HP0685,Pune,Wakad,Apartment,1390,4,22,Semi-furnished,Basic,11280000,8115,₹1Cr–₹2Cr
+HP0686,Bengaluru,Electronic City,Apartment,742,1,11,Unfurnished,Standard,4370000,5889,Under ₹50L
+HP0687,Bengaluru,Whitefield,Villa,1461,3,5,Semi-furnished,Basic,18680000,12786,₹1Cr–₹2Cr
+HP0688,Chennai,OMR,Apartment,1494,3,4,Semi-furnished,Standard,12880000,8621,₹1Cr–₹2Cr
+HP0689,Mumbai,Navi Mumbai,Apartment,2244,4,23,Unfurnished,Standard,23430000,10441,Above ₹2Cr
+HP0690,Hyderabad,Kompally,Apartment,992,3,8,Unfurnished,Standard,4250000,4284,Under ₹50L
+HP0691,Bengaluru,Electronic City,Apartment,958,2,0,Unfurnished,Standard,7460000,7787,₹50L–₹1Cr
+HP0692,Chennai,Velachery,Apartment,1473,4,10,Unfurnished,Standard,12350000,8384,₹1Cr–₹2Cr
+HP0693,Bengaluru,Yelahanka,Villa,1494,3,11,Semi-furnished,Premium,18360000,12289,₹1Cr–₹2Cr
+HP0694,Bengaluru,Electronic City,Apartment,925,3,16,Semi-furnished,Standard,6260000,6768,₹50L–₹1Cr
+HP0695,Chennai,Anna Nagar,Builder Floor,981,2,8,Semi-furnished,Standard,10170000,10367,₹1Cr–₹2Cr
+HP0696,Hyderabad,Miyapur,Apartment,1377,3,23,Semi-furnished,Premium,6690000,4858,₹50L–₹1Cr
+HP0697,Pune,Hinjawadi,Apartment,802,2,16,Unfurnished,Standard,4700000,5860,Under ₹50L
+HP0698,Hyderabad,Kondapur,Apartment,978,2,25,Unfurnished,Standard,6370000,6513,₹50L–₹1Cr
+HP0699,Pune,Hinjawadi,Apartment,1188,3,9,Semi-furnished,Premium,10340000,8704,₹1Cr–₹2Cr
+HP0700,Bengaluru,Electronic City,Apartment,1568,3,16,Furnished,Basic,13730000,8756,₹1Cr–₹2Cr
+HP0701,Bengaluru,Electronic City,Builder Floor,896,3,9,Semi-furnished,Premium,8580000,9576,₹50L–₹1Cr
+HP0702,Bengaluru,Whitefield,Builder Floor,376,1,18,Unfurnished,Standard,2680000,7128,Under ₹50L
+HP0703,Delhi NCR,Dwarka,Apartment,350,1,19,Semi-furnished,Standard,3390000,9686,Under ₹50L
+HP0704,Mumbai,Andheri,Apartment,621,1,8,Furnished,Standard,12510000,20145,₹1Cr–₹2Cr
+HP0705,Bengaluru,Yelahanka,Builder Floor,598,1,24,Semi-furnished,Basic,3050000,5100,Under ₹50L
+HP0706,Hyderabad,Kondapur,Apartment,1085,2,22,Unfurnished,Premium,6400000,5899,₹50L–₹1Cr
+HP0707,Mumbai,Mira Road,Villa,651,2,23,Unfurnished,Basic,8500000,13057,₹50L–₹1Cr
+HP0708,Mumbai,Navi Mumbai,Apartment,855,2,5,Semi-furnished,Standard,12170000,14234,₹1Cr–₹2Cr
+HP0709,Bengaluru,Sarjapur,Apartment,825,1,18,Furnished,Standard,6450000,7818,₹50L–₹1Cr
+HP0710,Hyderabad,Kondapur,Apartment,965,2,2,Semi-furnished,Standard,7980000,8269,₹50L–₹1Cr
+HP0711,Chennai,Porur,Villa,1705,3,2,Unfurnished,Basic,13640000,8000,₹1Cr–₹2Cr
+HP0712,Pune,Hadapsar,Apartment,1428,2,25,Semi-furnished,Premium,11040000,7731,₹1Cr–₹2Cr
+HP0713,Mumbai,Thane,Builder Floor,1157,2,3,Furnished,Standard,14660000,12671,₹1Cr–₹2Cr
+HP0714,Chennai,Anna Nagar,Apartment,956,2,22,Semi-furnished,Premium,10570000,11056,₹1Cr–₹2Cr
+HP0715,Mumbai,Navi Mumbai,Apartment,968,2,11,Furnished,Basic,15240000,15744,₹1Cr–₹2Cr
+HP0716,Delhi NCR,Gurugram Sector 56,Builder Floor,1288,3,7,Semi-furnished,Basic,11600000,9006,₹1Cr–₹2Cr
+HP0717,Hyderabad,Miyapur,Apartment,1395,2,1,Unfurnished,Standard,8630000,6186,₹50L–₹1Cr
+HP0718,Delhi NCR,Faridabad,Apartment,769,1,17,Semi-furnished,Basic,5250000,6827,₹50L–₹1Cr
+HP0719,Pune,Hinjawadi,Apartment,1165,4,18,Semi-furnished,Standard,6480000,5562,₹50L–₹1Cr
+HP0720,Chennai,Anna Nagar,Builder Floor,350,1,12,Furnished,Basic,3040000,8686,Under ₹50L
+HP0721,Hyderabad,Miyapur,Apartment,1239,3,21,Semi-furnished,Standard,6250000,5044,₹50L–₹1Cr
+HP0722,Bengaluru,Sarjapur,Apartment,1470,3,8,Semi-furnished,Premium,14760000,10041,₹1Cr–₹2Cr
+HP0723,Delhi NCR,Gurugram Sector 56,Villa,1032,2,14,Semi-furnished,Premium,11790000,11424,₹1Cr–₹2Cr
+HP0724,Chennai,Tambaram,Builder Floor,1913,4,7,Semi-furnished,Premium,11530000,6027,₹1Cr–₹2Cr
+HP0725,Delhi NCR,Gurugram Sector 56,Builder Floor,780,2,15,Unfurnished,Premium,9530000,12218,₹50L–₹1Cr
+HP0726,Delhi NCR,Greater Noida,Builder Floor,1241,3,3,Semi-furnished,Standard,9430000,7599,₹50L–₹1Cr
+HP0727,Bengaluru,Sarjapur,Builder Floor,1135,2,12,Semi-furnished,Standard,9950000,8767,₹50L–₹1Cr
+HP0728,Delhi NCR,Greater Noida,Apartment,1108,2,14,Semi-furnished,Premium,6830000,6164,₹50L–₹1Cr
+HP0729,Hyderabad,Kompally,Apartment,1102,2,14,Semi-furnished,Premium,7200000,6534,₹50L–₹1Cr
+HP0730,Hyderabad,Miyapur,Builder Floor,1195,2,11,Unfurnished,Premium,8260000,6912,₹50L–₹1Cr
+HP0731,Bengaluru,Electronic City,Builder Floor,1506,3,16,Semi-furnished,Standard,11300000,7503,₹1Cr–₹2Cr
+HP0732,Delhi NCR,Gurugram Sector 56,Villa,1729,5,13,Semi-furnished,Basic,14090000,8149,₹1Cr–₹2Cr
+HP0733,Delhi NCR,Faridabad,Apartment,1149,3,7,Semi-furnished,Premium,10010000,8712,₹1Cr–₹2Cr
+HP0734,Bengaluru,Whitefield,Apartment,1492,4,5,Semi-furnished,Premium,17680000,11850,₹1Cr–₹2Cr
+HP0735,Delhi NCR,Faridabad,Apartment,855,2,16,Semi-furnished,Standard,7060000,8257,₹50L–₹1Cr
+HP0736,Pune,Hinjawadi,Apartment,1472,2,24,Furnished,Premium,10230000,6950,₹1Cr–₹2Cr
+HP0737,Delhi NCR,Gurugram Sector 56,Apartment,830,1,19,Semi-furnished,Standard,5900000,7108,₹50L–₹1Cr
+HP0738,Bengaluru,HSR Layout,Builder Floor,1608,4,16,Unfurnished,Premium,15150000,9422,₹1Cr–₹2Cr
+HP0739,Bengaluru,HSR Layout,Apartment,2078,4,23,Semi-furnished,Basic,16590000,7984,₹1Cr–₹2Cr
+HP0740,Bengaluru,HSR Layout,Apartment,1099,2,23,Semi-furnished,Premium,13380000,12175,₹1Cr–₹2Cr
+HP0741,Delhi NCR,Gurugram Sector 56,Apartment,350,1,13,Semi-furnished,Basic,2200000,6286,Under ₹50L
+HP0742,Delhi NCR,Gurugram Sector 56,Apartment,920,1,2,Semi-furnished,Standard,9440000,10261,₹50L–₹1Cr
+HP0743,Mumbai,Andheri,Builder Floor,1667,3,16,Semi-furnished,Basic,28820000,17289,Above ₹2Cr
+HP0744,Delhi NCR,Gurugram Sector 56,Apartment,1382,3,16,Unfurnished,Standard,12910000,9342,₹1Cr–₹2Cr
+HP0745,Hyderabad,Miyapur,Apartment,1255,2,7,Semi-furnished,Standard,9140000,7283,₹50L–₹1Cr
+HP0746,Hyderabad,Kompally,Apartment,1574,3,22,Unfurnished,Premium,7930000,5038,₹50L–₹1Cr
+HP0747,Bengaluru,Yelahanka,Apartment,1353,2,22,Semi-furnished,Standard,7930000,5861,₹50L–₹1Cr
+HP0748,Bengaluru,Sarjapur,Apartment,1661,4,8,Semi-furnished,Premium,19730000,11878,₹1Cr–₹2Cr
+HP0749,Mumbai,Mira Road,Builder Floor,1536,3,12,Semi-furnished,Standard,18470000,12025,₹1Cr–₹2Cr
+HP0750,Mumbai,Thane,Builder Floor,1789,4,5,Semi-furnished,Basic,23520000,13147,Above ₹2Cr
+HP0751,Bengaluru,Yelahanka,Apartment,1301,3,4,Furnished,Standard,10020000,7702,₹1Cr–₹2Cr
+HP0752,Bengaluru,Electronic City,Apartment,1530,3,6,Semi-furnished,Standard,12480000,8157,₹1Cr–₹2Cr
+HP0753,Bengaluru,Whitefield,Apartment,1021,2,9,Semi-furnished,Standard,8710000,8531,₹50L–₹1Cr
+HP0754,Hyderabad,Miyapur,Apartment,897,2,7,Furnished,Premium,8230000,9175,₹50L–₹1Cr
+HP0755,Pune,Hinjawadi,Apartment,1867,4,3,Semi-furnished,Premium,19670000,10536,₹1Cr–₹2Cr
+HP0756,Bengaluru,Sarjapur,Builder Floor,1241,3,11,Semi-furnished,Standard,11300000,9106,₹1Cr–₹2Cr
+HP0757,Bengaluru,Yelahanka,Apartment,1488,3,16,Unfurnished,Premium,10940000,7352,₹1Cr–₹2Cr
+HP0758,Chennai,Anna Nagar,Builder Floor,1202,2,8,Unfurnished,Standard,6730000,5599,₹50L–₹1Cr
+HP0759,Delhi NCR,Faridabad,Apartment,904,1,13,Unfurnished,Standard,4950000,5476,Under ₹50L
+HP0760,Hyderabad,LB Nagar,Builder Floor,1155,3,7,Unfurnished,Standard,9340000,8087,₹50L–₹1Cr
+HP0761,Pune,Hinjawadi,Apartment,1753,4,18,Semi-furnished,Basic,9100000,5191,₹50L–₹1Cr
+HP0762,Delhi NCR,Greater Noida,Apartment,1383,3,16,Unfurnished,Standard,8890000,6428,₹50L–₹1Cr
+HP0763,Delhi NCR,Dwarka,Apartment,431,1,24,Semi-furnished,Standard,3940000,9142,Under ₹50L
+HP0764,Delhi NCR,Noida Sector 62,Builder Floor,1060,2,1,Unfurnished,Standard,11200000,10566,₹1Cr–₹2Cr
+HP0765,Chennai,OMR,Apartment,1899,4,22,Unfurnished,Standard,11490000,6051,₹1Cr–₹2Cr
+HP0766,Delhi NCR,Gurugram Sector 56,Apartment,1060,3,8,Furnished,Standard,11490000,10840,₹1Cr–₹2Cr
+HP0767,Delhi NCR,Faridabad,Apartment,394,1,1,Semi-furnished,Basic,2880000,7310,Under ₹50L
+HP0768,Delhi NCR,Noida Sector 62,Apartment,1945,4,17,Furnished,Standard,17430000,8961,₹1Cr–₹2Cr
+HP0769,Delhi NCR,Greater Noida,Builder Floor,1437,4,4,Semi-furnished,Premium,11240000,7822,₹1Cr–₹2Cr
+HP0770,Pune,Hadapsar,Apartment,1121,2,4,Unfurnished,Standard,8850000,7895,₹50L–₹1Cr
+HP0771,Bengaluru,Yelahanka,Apartment,994,2,25,Semi-furnished,Standard,7220000,7264,₹50L–₹1Cr
+HP0772,Hyderabad,LB Nagar,Apartment,1605,3,5,Semi-furnished,Standard,15250000,9502,₹1Cr–₹2Cr
+HP0773,Hyderabad,Kompally,Builder Floor,922,2,14,Unfurnished,Standard,5560000,6030,₹50L–₹1Cr
+HP0774,Mumbai,Navi Mumbai,Builder Floor,1632,3,5,Furnished,Standard,28570000,17506,Above ₹2Cr
+HP0775,Delhi NCR,Greater Noida,Apartment,1378,3,3,Semi-furnished,Premium,10460000,7591,₹1Cr–₹2Cr
+HP0776,Mumbai,Andheri,Apartment,1253,4,0,Semi-furnished,Standard,24370000,19449,Above ₹2Cr
+HP0777,Pune,Hadapsar,Apartment,1211,2,0,Semi-furnished,Standard,9070000,7490,₹50L–₹1Cr
+HP0778,Delhi NCR,Noida Sector 62,Apartment,1077,2,12,Semi-furnished,Standard,10360000,9619,₹1Cr–₹2Cr
+HP0779,Mumbai,Navi Mumbai,Apartment,1589,3,11,Unfurnished,Standard,22660000,14261,Above ₹2Cr
+HP0780,Mumbai,Thane,Apartment,787,1,1,Furnished,Standard,12870000,16353,₹1Cr–₹2Cr
+HP0781,Bengaluru,Electronic City,Apartment,469,2,9,Semi-furnished,Basic,4400000,9382,Under ₹50L
+HP0782,Chennai,OMR,Builder Floor,1408,3,7,Unfurnished,Premium,12260000,8707,₹1Cr–₹2Cr
+HP0783,Hyderabad,Miyapur,Apartment,1415,3,14,Unfurnished,Standard,9540000,6742,₹50L–₹1Cr
+HP0784,Pune,Hinjawadi,Builder Floor,1352,2,25,Semi-furnished,Standard,8780000,6494,₹50L–₹1Cr
+HP0785,Chennai,Tambaram,Apartment,1321,2,17,Furnished,Basic,9640000,7298,₹50L–₹1Cr
+HP0786,Bengaluru,Sarjapur,Apartment,1015,1,23,Furnished,Premium,8400000,8276,₹50L–₹1Cr
+HP0787,Mumbai,Borivali,Apartment,1481,3,4,Semi-furnished,Basic,23230000,15685,Above ₹2Cr
+HP0788,Bengaluru,HSR Layout,Builder Floor,1131,4,5,Furnished,Standard,11840000,10469,₹1Cr–₹2Cr
+HP0789,Mumbai,Thane,Builder Floor,945,2,19,Semi-furnished,Premium,12720000,13460,₹1Cr–₹2Cr
+HP0790,Pune,Wagholi,Apartment,1019,1,8,Unfurnished,Standard,7020000,6889,₹50L–₹1Cr
+HP0791,Delhi NCR,Dwarka,Apartment,1999,5,22,Semi-furnished,Premium,22090000,11051,Above ₹2Cr
+HP0792,Bengaluru,Yelahanka,Apartment,421,1,12,Unfurnished,Basic,2430000,5772,Under ₹50L
+HP0793,Bengaluru,Yelahanka,Apartment,1360,4,5,Unfurnished,Standard,9730000,7154,₹50L–₹1Cr
+HP0794,Delhi NCR,Dwarka,Apartment,445,1,21,Semi-furnished,Premium,4360000,9798,Under ₹50L
+HP0795,Delhi NCR,Faridabad,Apartment,1105,2,14,Unfurnished,Standard,7370000,6670,₹50L–₹1Cr
+HP0796,Bengaluru,Whitefield,Apartment,968,2,20,Furnished,Standard,10700000,11054,₹1Cr–₹2Cr
+HP0797,Delhi NCR,Noida Sector 62,Builder Floor,350,1,11,Furnished,Standard,4830000,13800,Under ₹50L
+HP0798,Delhi NCR,Greater Noida,Apartment,1313,3,3,Semi-furnished,Standard,10730000,8172,₹1Cr–₹2Cr
+HP0799,Pune,Wagholi,Apartment,990,2,17,Semi-furnished,Premium,6550000,6616,₹50L–₹1Cr
+HP0800,Pune,Wakad,Apartment,350,1,3,Semi-furnished,Standard,2620000,7486,Under ₹50L
+HP0801,Pune,Wagholi,Apartment,1503,2,17,Unfurnished,Premium,9850000,6554,₹50L–₹1Cr
+HP0802,Bengaluru,Sarjapur,Apartment,1753,4,10,Unfurnished,Standard,13050000,7444,₹1Cr–₹2Cr
+HP0803,Chennai,Tambaram,Builder Floor,1776,3,20,Unfurnished,Standard,10070000,5670,₹1Cr–₹2Cr
+HP0804,Hyderabad,Gachibowli,Builder Floor,1301,2,22,Unfurnished,Standard,10330000,7940,₹1Cr–₹2Cr
+HP0805,Delhi NCR,Noida Sector 62,Apartment,1169,3,10,Unfurnished,Standard,9660000,8263,₹50L–₹1Cr
+HP0806,Delhi NCR,Faridabad,Builder Floor,1708,4,22,Unfurnished,Premium,14850000,8694,₹1Cr–₹2Cr
+HP0807,Pune,Wagholi,Apartment,1857,4,2,Unfurnished,Standard,11350000,6112,₹1Cr–₹2Cr
+HP0808,Delhi NCR,Greater Noida,Apartment,1626,3,2,Furnished,Standard,13670000,8407,₹1Cr–₹2Cr
+HP0809,Hyderabad,Kompally,Apartment,755,2,25,Unfurnished,Standard,4460000,5907,Under ₹50L
+HP0810,Chennai,Velachery,Apartment,1235,3,14,Unfurnished,Standard,9840000,7968,₹50L–₹1Cr
+HP0811,Delhi NCR,Greater Noida,Apartment,1335,3,11,Semi-furnished,Premium,12760000,9558,₹1Cr–₹2Cr
+HP0812,Delhi NCR,Noida Sector 62,Builder Floor,390,1,4,Unfurnished,Basic,3320000,8513,Under ₹50L
+HP0813,Chennai,Velachery,Apartment,1347,3,7,Semi-furnished,Basic,11180000,8300,₹1Cr–₹2Cr
+HP0814,Hyderabad,LB Nagar,Builder Floor,2105,4,17,Unfurnished,Standard,12370000,5876,₹1Cr–₹2Cr
+HP0815,Delhi NCR,Gurugram Sector 56,Builder Floor,1419,2,21,Semi-furnished,Basic,13490000,9507,₹1Cr–₹2Cr
+HP0816,Chennai,Velachery,Builder Floor,1769,4,23,Semi-furnished,Premium,15350000,8677,₹1Cr–₹2Cr
+HP0817,Mumbai,Thane,Apartment,1227,3,10,Semi-furnished,Standard,20440000,16659,Above ₹2Cr
+HP0818,Hyderabad,Kompally,Builder Floor,1119,3,11,Semi-furnished,Standard,5570000,4978,₹50L–₹1Cr
+HP0819,Pune,Wagholi,Apartment,1310,2,4,Semi-furnished,Standard,8220000,6275,₹50L–₹1Cr
+HP0820,Bengaluru,HSR Layout,Apartment,807,1,2,Unfurnished,Standard,9540000,11822,₹50L–₹1Cr
+HP0821,Delhi NCR,Faridabad,Apartment,745,2,11,Unfurnished,Premium,3960000,5315,Under ₹50L
+HP0822,Hyderabad,Kondapur,Builder Floor,1682,3,15,Semi-furnished,Standard,13490000,8020,₹1Cr–₹2Cr
+HP0823,Bengaluru,Yelahanka,Apartment,1726,3,2,Unfurnished,Basic,13900000,8053,₹1Cr–₹2Cr
+HP0824,Pune,Hadapsar,Apartment,734,2,10,Unfurnished,Standard,4950000,6744,Under ₹50L
+HP0825,Mumbai,Borivali,Builder Floor,1557,2,16,Semi-furnished,Premium,21750000,13969,Above ₹2Cr
+HP0826,Delhi NCR,Faridabad,Apartment,1113,2,21,Unfurnished,Premium,7070000,6352,₹50L–₹1Cr
+HP0827,Hyderabad,Kompally,Builder Floor,1293,3,24,Unfurnished,Basic,5970000,4617,₹50L–₹1Cr
+HP0828,Bengaluru,Electronic City,Apartment,1343,4,8,Semi-furnished,Standard,10060000,7491,₹1Cr–₹2Cr
+HP0829,Mumbai,Borivali,Apartment,1568,3,10,Semi-furnished,Basic,18670000,11907,₹1Cr–₹2Cr
+HP0830,Bengaluru,Sarjapur,Apartment,1185,2,22,Furnished,Standard,9710000,8194,₹50L–₹1Cr
+HP0831,Pune,Wagholi,Apartment,1742,4,18,Furnished,Basic,10880000,6246,₹1Cr–₹2Cr
+HP0832,Hyderabad,Kondapur,Apartment,1280,4,7,Furnished,Premium,12410000,9695,₹1Cr–₹2Cr
+HP0833,Bengaluru,Yelahanka,Apartment,1412,3,17,Semi-furnished,Premium,14540000,10297,₹1Cr–₹2Cr
+HP0834,Pune,Hinjawadi,Apartment,800,1,4,Unfurnished,Basic,4640000,5800,Under ₹50L
+HP0835,Pune,Kharadi,Builder Floor,2057,5,11,Semi-furnished,Standard,19410000,9436,₹1Cr–₹2Cr
+HP0836,Hyderabad,Kompally,Builder Floor,1347,3,7,Semi-furnished,Basic,7360000,5464,₹50L–₹1Cr
+HP0837,Mumbai,Navi Mumbai,Apartment,1449,3,25,Semi-furnished,Standard,17170000,11850,₹1Cr–₹2Cr
+HP0838,Chennai,Anna Nagar,Apartment,475,1,0,Unfurnished,Basic,3030000,6379,Under ₹50L
+HP0839,Bengaluru,Sarjapur,Apartment,804,2,22,Unfurnished,Standard,5060000,6294,₹50L–₹1Cr
+HP0840,Hyderabad,Gachibowli,Builder Floor,1670,3,7,Unfurnished,Premium,13300000,7964,₹1Cr–₹2Cr
+HP0841,Delhi NCR,Noida Sector 62,Builder Floor,1270,2,0,Unfurnished,Basic,10780000,8488,₹1Cr–₹2Cr
+HP0842,Mumbai,Navi Mumbai,Apartment,350,1,17,Unfurnished,Premium,5600000,16000,₹50L–₹1Cr
+HP0843,Hyderabad,LB Nagar,Apartment,1586,3,17,Furnished,Basic,8750000,5517,₹50L–₹1Cr
+HP0844,Bengaluru,HSR Layout,Builder Floor,922,2,3,Unfurnished,Standard,8940000,9696,₹50L–₹1Cr
+HP0845,Delhi NCR,Faridabad,Builder Floor,1743,3,0,Semi-furnished,Standard,11190000,6420,₹1Cr–₹2Cr
+HP0846,Mumbai,Mira Road,Apartment,1113,2,2,Furnished,Premium,17160000,15418,₹1Cr–₹2Cr
+HP0847,Bengaluru,Yelahanka,Builder Floor,1236,3,10,Semi-furnished,Basic,9790000,7921,₹50L–₹1Cr
+HP0848,Pune,Hinjawadi,Apartment,1645,4,3,Semi-furnished,Basic,10150000,6170,₹1Cr–₹2Cr
+HP0849,Delhi NCR,Dwarka,Apartment,773,1,18,Semi-furnished,Standard,6790000,8784,₹50L–₹1Cr
+HP0850,Chennai,Velachery,Builder Floor,733,1,2,Unfurnished,Standard,6480000,8840,₹50L–₹1Cr
+HP0851,Delhi NCR,Noida Sector 62,Apartment,1067,2,20,Semi-furnished,Standard,9810000,9194,₹50L–₹1Cr
+HP0852,Delhi NCR,Faridabad,Apartment,1497,3,22,Furnished,Basic,9380000,6266,₹50L–₹1Cr
+HP0853,Mumbai,Thane,Builder Floor,591,1,18,Semi-furnished,Standard,7820000,13232,₹50L–₹1Cr
+HP0854,Chennai,Velachery,Builder Floor,449,1,24,Furnished,Premium,3430000,7639,Under ₹50L
+HP0855,Delhi NCR,Noida Sector 62,Apartment,1496,3,24,Furnished,Standard,14520000,9706,₹1Cr–₹2Cr
+HP0856,Hyderabad,Gachibowli,Apartment,897,2,1,Semi-furnished,Standard,9010000,10045,₹50L–₹1Cr
+HP0857,Pune,Hinjawadi,Builder Floor,985,2,8,Semi-furnished,Standard,5490000,5574,₹50L–₹1Cr
+HP0858,Mumbai,Thane,Apartment,370,1,19,Semi-furnished,Standard,5020000,13568,₹50L–₹1Cr
+HP0859,Bengaluru,HSR Layout,Villa,865,1,8,Semi-furnished,Premium,12440000,14382,₹1Cr–₹2Cr
+HP0860,Hyderabad,Kompally,Builder Floor,1147,2,19,Semi-furnished,Standard,7210000,6286,₹50L–₹1Cr
+HP0861,Pune,Kharadi,Apartment,1541,3,20,Semi-furnished,Basic,13730000,8910,₹1Cr–₹2Cr
+HP0862,Pune,Kharadi,Apartment,826,3,25,Furnished,Premium,9070000,10981,₹50L–₹1Cr
+HP0863,Mumbai,Borivali,Builder Floor,1846,4,8,Unfurnished,Standard,23160000,12546,Above ₹2Cr
+HP0864,Hyderabad,LB Nagar,Villa,862,2,9,Semi-furnished,Standard,8350000,9687,₹50L–₹1Cr
+HP0865,Delhi NCR,Gurugram Sector 56,Apartment,863,2,0,Unfurnished,Standard,7970000,9235,₹50L–₹1Cr
+HP0866,Chennai,Tambaram,Apartment,1796,4,7,Semi-furnished,Standard,9680000,5390,₹50L–₹1Cr
+HP0867,Mumbai,Borivali,Builder Floor,1239,2,7,Semi-furnished,Standard,10650000,8596,₹1Cr–₹2Cr
+HP0868,Mumbai,Borivali,Apartment,918,2,11,Semi-furnished,Standard,12750000,13889,₹1Cr–₹2Cr
+HP0869,Delhi NCR,Dwarka,Apartment,1085,2,10,Semi-furnished,Standard,9100000,8387,₹50L–₹1Cr
+HP0870,Delhi NCR,Greater Noida,Builder Floor,1718,4,22,Semi-furnished,Basic,11040000,6426,₹1Cr–₹2Cr
+HP0871,Pune,Hinjawadi,Builder Floor,1766,4,20,Unfurnished,Premium,8740000,4949,₹50L–₹1Cr
+HP0872,Delhi NCR,Gurugram Sector 56,Builder Floor,807,2,18,Unfurnished,Standard,6650000,8240,₹50L–₹1Cr
+HP0873,Chennai,Tambaram,Builder Floor,1132,2,0,Unfurnished,Standard,7290000,6440,₹50L–₹1Cr
+HP0874,Bengaluru,HSR Layout,Apartment,1188,2,12,Furnished,Standard,12210000,10278,₹1Cr–₹2Cr
+HP0875,Pune,Wakad,Builder Floor,736,3,18,Unfurnished,Standard,5660000,7690,₹50L–₹1Cr
+HP0876,Mumbai,Mira Road,Apartment,1127,2,6,Furnished,Standard,14590000,12946,₹1Cr–₹2Cr
+HP0877,Bengaluru,Whitefield,Apartment,1152,2,11,Unfurnished,Standard,10530000,9141,₹1Cr–₹2Cr
+HP0878,Bengaluru,Electronic City,Builder Floor,1629,4,18,Semi-furnished,Premium,14140000,8680,₹1Cr–₹2Cr
+HP0879,Pune,Wagholi,Builder Floor,1657,4,20,Semi-furnished,Premium,12740000,7689,₹1Cr–₹2Cr
+HP0880,Hyderabad,Miyapur,Builder Floor,1012,2,22,Semi-furnished,Premium,6620000,6542,₹50L–₹1Cr
+HP0881,Bengaluru,Whitefield,Apartment,1060,2,11,Semi-furnished,Standard,9340000,8811,₹50L–₹1Cr
+HP0882,Pune,Hadapsar,Villa,1429,3,10,Semi-furnished,Standard,12280000,8593,₹1Cr–₹2Cr
+HP0883,Chennai,Anna Nagar,Apartment,904,2,9,Furnished,Standard,9300000,10288,₹50L–₹1Cr
+HP0884,Hyderabad,Gachibowli,Builder Floor,1397,2,17,Semi-furnished,Basic,9350000,6693,₹50L–₹1Cr
+HP0885,Delhi NCR,Gurugram Sector 56,Builder Floor,1113,2,10,Unfurnished,Standard,10250000,9209,₹1Cr–₹2Cr
+HP0886,Bengaluru,HSR Layout,Apartment,743,2,10,Unfurnished,Standard,7260000,9771,₹50L–₹1Cr
+HP0887,Bengaluru,Whitefield,Builder Floor,748,3,4,Semi-furnished,Standard,7310000,9773,₹50L–₹1Cr
+HP0888,Delhi NCR,Noida Sector 62,Builder Floor,1758,4,12,Semi-furnished,Standard,13770000,7833,₹1Cr–₹2Cr
+HP0889,Delhi NCR,Dwarka,Builder Floor,1084,1,6,Semi-furnished,Standard,7800000,7196,₹50L–₹1Cr
+HP0890,Pune,Hinjawadi,Builder Floor,1839,4,13,Semi-furnished,Standard,12610000,6857,₹1Cr–₹2Cr
+HP0891,Bengaluru,HSR Layout,Builder Floor,934,3,23,Semi-furnished,Standard,10100000,10814,₹1Cr–₹2Cr
+HP0892,Chennai,Porur,Apartment,1272,3,20,Semi-furnished,Standard,6680000,5252,₹50L–₹1Cr
+HP0893,Bengaluru,Electronic City,Apartment,2155,4,12,Semi-furnished,Standard,17460000,8102,₹1Cr–₹2Cr
+HP0894,Delhi NCR,Noida Sector 62,Villa,706,2,25,Semi-furnished,Basic,7290000,10326,₹50L–₹1Cr
+HP0895,Mumbai,Thane,Villa,353,1,25,Semi-furnished,Premium,6370000,18045,₹50L–₹1Cr
+HP0896,Mumbai,Borivali,Villa,1690,3,11,Furnished,Basic,26620000,15751,Above ₹2Cr
+HP0897,Bengaluru,Electronic City,Apartment,803,1,19,Semi-furnished,Standard,5270000,6563,₹50L–₹1Cr
+HP0898,Delhi NCR,Greater Noida,Apartment,1141,2,8,Furnished,Standard,9470000,8300,₹50L–₹1Cr
+HP0899,Delhi NCR,Gurugram Sector 56,Builder Floor,904,1,22,Unfurnished,Standard,8090000,8949,₹50L–₹1Cr
+HP0900,Hyderabad,LB Nagar,Builder Floor,1263,2,9,Semi-furnished,Premium,10240000,8108,₹1Cr–₹2Cr
+HP0901,Hyderabad,Miyapur,Apartment,751,2,6,Semi-furnished,Standard,4860000,6471,Under ₹50L
+HP0902,Bengaluru,Electronic City,Apartment,1074,2,3,Semi-furnished,Premium,8590000,7998,₹50L–₹1Cr
+HP0903,Delhi NCR,Faridabad,Apartment,1339,3,21,Unfurnished,Premium,10250000,7655,₹1Cr–₹2Cr
+HP0904,Hyderabad,Kondapur,Apartment,727,1,7,Semi-furnished,Basic,5810000,7992,₹50L–₹1Cr
+HP0905,Chennai,OMR,Apartment,856,2,21,Semi-furnished,Standard,5820000,6799,₹50L–₹1Cr
+HP0906,Pune,Wakad,Apartment,1004,1,2,Furnished,Standard,9880000,9841,₹50L–₹1Cr
+HP0907,Hyderabad,Kondapur,Apartment,550,2,13,Unfurnished,Standard,4910000,8927,Under ₹50L
+HP0908,Delhi NCR,Dwarka,Builder Floor,973,1,11,Unfurnished,Standard,7590000,7801,₹50L–₹1Cr
+HP0909,Bengaluru,Whitefield,Builder Floor,1200,2,11,Semi-furnished,Standard,13110000,10925,₹1Cr–₹2Cr
+HP0910,Bengaluru,Sarjapur,Villa,982,2,4,Semi-furnished,Standard,9800000,9980,₹50L–₹1Cr
+HP0911,Mumbai,Andheri,Apartment,1036,3,1,Unfurnished,Standard,20070000,19373,Above ₹2Cr
+HP0912,Mumbai,Andheri,Apartment,1142,3,9,Semi-furnished,Standard,22700000,19877,Above ₹2Cr
+HP0913,Chennai,Anna Nagar,Apartment,875,2,12,Semi-furnished,Standard,7260000,8297,₹50L–₹1Cr
+HP0914,Chennai,Velachery,Apartment,1440,3,20,Unfurnished,Premium,13380000,9292,₹1Cr–₹2Cr
+HP0915,Chennai,Porur,Apartment,1753,3,12,Semi-furnished,Basic,12010000,6851,₹1Cr–₹2Cr
+HP0916,Chennai,Anna Nagar,Builder Floor,955,2,6,Semi-furnished,Standard,7410000,7759,₹50L–₹1Cr
+HP0917,Delhi NCR,Faridabad,Builder Floor,1354,2,6,Semi-furnished,Premium,10730000,7925,₹1Cr–₹2Cr
+HP0918,Delhi NCR,Noida Sector 62,Builder Floor,1049,1,15,Semi-furnished,Standard,10410000,9924,₹1Cr–₹2Cr
+HP0919,Bengaluru,Electronic City,Apartment,1304,3,11,Unfurnished,Standard,10630000,8152,₹1Cr–₹2Cr
+HP0920,Hyderabad,Gachibowli,Apartment,1808,3,23,Furnished,Standard,14110000,7804,₹1Cr–₹2Cr
+HP0921,Delhi NCR,Dwarka,Apartment,1364,3,11,Semi-furnished,Basic,11410000,8365,₹1Cr–₹2Cr
+HP0922,Mumbai,Thane,Apartment,405,1,14,Unfurnished,Premium,6000000,14815,₹50L–₹1Cr
+HP0923,Pune,Hadapsar,Builder Floor,1341,3,1,Furnished,Standard,10850000,8091,₹1Cr–₹2Cr
+HP0924,Hyderabad,Miyapur,Apartment,1668,3,5,Unfurnished,Standard,13390000,8028,₹1Cr–₹2Cr
+HP0925,Delhi NCR,Gurugram Sector 56,Builder Floor,1057,3,22,Semi-furnished,Standard,10050000,9508,₹1Cr–₹2Cr
+HP0926,Bengaluru,Yelahanka,Apartment,1568,3,8,Semi-furnished,Standard,12390000,7902,₹1Cr–₹2Cr
+HP0927,Delhi NCR,Dwarka,Villa,860,2,10,Furnished,Standard,11760000,13674,₹1Cr–₹2Cr
+HP0928,Mumbai,Navi Mumbai,Villa,526,1,15,Furnished,Standard,8830000,16787,₹50L–₹1Cr
+HP0929,Hyderabad,Kondapur,Apartment,1209,3,1,Unfurnished,Standard,10860000,8983,₹1Cr–₹2Cr
+HP0930,Pune,Wagholi,Builder Floor,412,1,13,Semi-furnished,Basic,1960000,4757,Under ₹50L
+HP0931,Bengaluru,Yelahanka,Apartment,1049,2,9,Unfurnished,Standard,7370000,7026,₹50L–₹1Cr
+HP0932,Bengaluru,Sarjapur,Builder Floor,1690,3,3,Semi-furnished,Premium,19280000,11408,₹1Cr–₹2Cr
+HP0933,Bengaluru,Electronic City,Builder Floor,350,1,10,Semi-furnished,Standard,3170000,9057,Under ₹50L
+HP0934,Mumbai,Mira Road,Builder Floor,613,1,11,Unfurnished,Standard,6250000,10196,₹50L–₹1Cr
+HP0935,Mumbai,Thane,Builder Floor,717,1,4,Unfurnished,Standard,8550000,11925,₹50L–₹1Cr
+HP0936,Delhi NCR,Noida Sector 62,Apartment,1123,1,14,Unfurnished,Premium,11450000,10196,₹1Cr–₹2Cr
+HP0937,Chennai,Porur,Builder Floor,996,1,19,Unfurnished,Standard,5660000,5683,₹50L–₹1Cr
+HP0938,Delhi NCR,Dwarka,Builder Floor,1738,4,6,Unfurnished,Premium,16390000,9430,₹1Cr–₹2Cr
+HP0939,Chennai,Anna Nagar,Apartment,1551,2,25,Furnished,Basic,13550000,8736,₹1Cr–₹2Cr
+HP0940,Delhi NCR,Greater Noida,Apartment,1358,2,15,Semi-furnished,Premium,10250000,7548,₹1Cr–₹2Cr
+HP0941,Bengaluru,HSR Layout,Builder Floor,1211,4,20,Semi-furnished,Premium,10250000,8464,₹1Cr–₹2Cr
+HP0942,Mumbai,Navi Mumbai,Apartment,1315,2,1,Furnished,Standard,18030000,13711,₹1Cr–₹2Cr
+HP0943,Delhi NCR,Dwarka,Apartment,788,2,19,Semi-furnished,Standard,6920000,8782,₹50L–₹1Cr
+HP0944,Bengaluru,Yelahanka,Builder Floor,1510,3,8,Semi-furnished,Basic,8330000,5517,₹50L–₹1Cr
+HP0945,Hyderabad,Kompally,Builder Floor,683,2,18,Furnished,Standard,4260000,6237,Under ₹50L
+HP0946,Bengaluru,Yelahanka,Apartment,1501,2,20,Semi-furnished,Basic,8460000,5636,₹50L–₹1Cr
+HP0947,Pune,Hadapsar,Apartment,1648,3,6,Semi-furnished,Basic,14340000,8701,₹1Cr–₹2Cr
+HP0948,Mumbai,Thane,Apartment,1239,2,6,Furnished,Premium,27550000,22236,Above ₹2Cr
+HP0949,Mumbai,Thane,Builder Floor,1076,4,1,Semi-furnished,Standard,13590000,12630,₹1Cr–₹2Cr
+HP0950,Bengaluru,Yelahanka,Apartment,1318,2,15,Semi-furnished,Standard,10340000,7845,₹1Cr–₹2Cr
+HP0951,Hyderabad,Gachibowli,Apartment,350,1,20,Furnished,Standard,2830000,8086,Under ₹50L
+HP0952,Bengaluru,Sarjapur,Builder Floor,1277,2,10,Semi-furnished,Standard,10650000,8340,₹1Cr–₹2Cr
+HP0953,Bengaluru,Whitefield,Builder Floor,1102,1,4,Furnished,Standard,14460000,13122,₹1Cr–₹2Cr
+HP0954,Delhi NCR,Faridabad,Builder Floor,1129,3,8,Unfurnished,Standard,7330000,6492,₹50L–₹1Cr
+HP0955,Chennai,Anna Nagar,Apartment,1447,4,10,Unfurnished,Standard,11450000,7913,₹1Cr–₹2Cr
+HP0956,Mumbai,Andheri,Builder Floor,1119,2,23,Semi-furnished,Premium,17010000,15201,₹1Cr–₹2Cr
+HP0957,Mumbai,Thane,Apartment,671,1,3,Unfurnished,Standard,10570000,15753,₹1Cr–₹2Cr
+HP0958,Hyderabad,LB Nagar,Apartment,1091,1,8,Furnished,Premium,6020000,5518,₹50L–₹1Cr
+HP0959,Hyderabad,Gachibowli,Builder Floor,1178,2,16,Unfurnished,Standard,8750000,7428,₹50L–₹1Cr
+HP0960,Hyderabad,Kompally,Builder Floor,1198,2,6,Semi-furnished,Standard,7650000,6386,₹50L–₹1Cr
+HP0961,Hyderabad,LB Nagar,Apartment,1218,2,23,Unfurnished,Standard,7090000,5821,₹50L–₹1Cr
+HP0962,Bengaluru,Yelahanka,Builder Floor,1587,3,23,Furnished,Basic,12280000,7738,₹1Cr–₹2Cr
+HP0963,Delhi NCR,Dwarka,Apartment,694,2,9,Semi-furnished,Premium,8330000,12003,₹50L–₹1Cr
+HP0964,Delhi NCR,Greater Noida,Apartment,1224,3,19,Unfurnished,Standard,6710000,5482,₹50L–₹1Cr
+HP0965,Chennai,OMR,Apartment,1692,3,19,Unfurnished,Standard,13400000,7920,₹1Cr–₹2Cr
+HP0966,Hyderabad,Miyapur,Apartment,421,1,17,Semi-furnished,Premium,2410000,5724,Under ₹50L
+HP0967,Chennai,Tambaram,Builder Floor,1225,3,4,Furnished,Standard,9760000,7967,₹50L–₹1Cr
+HP0968,Delhi NCR,Noida Sector 62,Builder Floor,904,2,1,Furnished,Standard,9570000,10586,₹50L–₹1Cr
+HP0969,Hyderabad,Kompally,Builder Floor,994,3,9,Unfurnished,Standard,5530000,5563,₹50L–₹1Cr
+HP0970,Delhi NCR,Dwarka,Apartment,770,2,3,Semi-furnished,Premium,7970000,10351,₹50L–₹1Cr
+HP0971,Bengaluru,Sarjapur,Apartment,1079,1,7,Unfurnished,Standard,9190000,8517,₹50L–₹1Cr
+HP0972,Delhi NCR,Noida Sector 62,Apartment,1923,3,16,Semi-furnished,Basic,16230000,8440,₹1Cr–₹2Cr
+HP0973,Delhi NCR,Noida Sector 62,Builder Floor,619,1,15,Semi-furnished,Standard,4810000,7771,Under ₹50L
+HP0974,Chennai,Porur,Apartment,659,1,5,Unfurnished,Basic,4080000,6191,Under ₹50L
+HP0975,Bengaluru,Yelahanka,Apartment,603,2,0,Semi-furnished,Premium,5120000,8491,₹50L–₹1Cr
+HP0976,Pune,Kharadi,Builder Floor,1876,4,5,Furnished,Standard,16440000,8763,₹1Cr–₹2Cr
+HP0977,Hyderabad,Kompally,Builder Floor,956,3,11,Unfurnished,Standard,5040000,5272,₹50L–₹1Cr
+HP0978,Bengaluru,HSR Layout,Apartment,1139,3,20,Unfurnished,Basic,8660000,7603,₹50L–₹1Cr
+HP0979,Hyderabad,LB Nagar,Apartment,981,2,9,Unfurnished,Premium,7240000,7380,₹50L–₹1Cr
+HP0980,Delhi NCR,Noida Sector 62,Builder Floor,753,2,7,Unfurnished,Standard,6850000,9097,₹50L–₹1Cr
+HP0981,Chennai,Anna Nagar,Apartment,1051,2,14,Unfurnished,Premium,9530000,9068,₹50L–₹1Cr
+HP0982,Mumbai,Borivali,Apartment,2182,5,1,Semi-furnished,Basic,37020000,16966,Above ₹2Cr
+HP0983,Pune,Wagholi,Builder Floor,1735,4,5,Unfurnished,Premium,9110000,5251,₹50L–₹1Cr
+HP0984,Hyderabad,LB Nagar,Apartment,792,2,0,Semi-furnished,Standard,6530000,8245,₹50L–₹1Cr
+HP0985,Delhi NCR,Faridabad,Apartment,1422,3,13,Furnished,Standard,11330000,7968,₹1Cr–₹2Cr
+HP0986,Chennai,Velachery,Apartment,801,1,11,Furnished,Standard,7480000,9338,₹50L–₹1Cr
+HP0987,Bengaluru,Yelahanka,Apartment,404,1,15,Semi-furnished,Basic,3070000,7599,Under ₹50L
+HP0988,Delhi NCR,Faridabad,Apartment,1578,4,16,Unfurnished,Premium,11660000,7389,₹1Cr–₹2Cr
+HP0989,Bengaluru,Electronic City,Apartment,1637,3,10,Unfurnished,Premium,13820000,8442,₹1Cr–₹2Cr
+HP0990,Mumbai,Borivali,Apartment,1589,4,22,Unfurnished,Standard,17710000,11145,₹1Cr–₹2Cr
+HP0991,Pune,Wakad,Apartment,953,1,23,Furnished,Premium,9710000,10189,₹50L–₹1Cr
+HP0992,Mumbai,Andheri,Builder Floor,1080,2,2,Furnished,Basic,14710000,13620,₹1Cr–₹2Cr
+HP0993,Mumbai,Borivali,Villa,1465,3,23,Semi-furnished,Basic,22480000,15345,Above ₹2Cr
+HP0994,Delhi NCR,Dwarka,Apartment,1314,2,5,Unfurnished,Basic,10880000,8280,₹1Cr–₹2Cr
+HP0995,Chennai,Velachery,Apartment,985,3,6,Semi-furnished,Standard,7470000,7584,₹50L–₹1Cr
+HP0996,Bengaluru,Yelahanka,Builder Floor,470,1,13,Unfurnished,Basic,2950000,6277,Under ₹50L
+HP0997,Pune,Kharadi,Villa,1198,2,0,Furnished,Standard,15120000,12621,₹1Cr–₹2Cr
+HP0998,Delhi NCR,Greater Noida,Builder Floor,1603,3,9,Unfurnished,Basic,11640000,7261,₹1Cr–₹2Cr
+HP0999,Chennai,OMR,Apartment,647,1,5,Semi-furnished,Standard,6620000,10232,₹50L–₹1Cr
+HP1000,Bengaluru,Yelahanka,Apartment,1418,3,12,Semi-furnished,Premium,14120000,9958,₹1Cr–₹2Cr
+HP1001,Delhi NCR,Greater Noida,Apartment,1289,3,21,Unfurnished,Standard,7820000,6067,₹50L–₹1Cr
+HP1002,Hyderabad,LB Nagar,Builder Floor,1465,3,24,Semi-furnished,Basic,9390000,6410,₹50L–₹1Cr
+HP1003,Delhi NCR,Dwarka,Apartment,1516,3,5,Furnished,Standard,17150000,11313,₹1Cr–₹2Cr
+HP1004,Delhi NCR,Greater Noida,Apartment,858,3,14,Unfurnished,Standard,5200000,6061,₹50L–₹1Cr
+HP1005,Pune,Wakad,Apartment,471,2,12,Semi-furnished,Standard,3350000,7113,Under ₹50L
+HP1006,Bengaluru,Electronic City,Apartment,926,2,10,Semi-furnished,Standard,7220000,7797,₹50L–₹1Cr
+HP1007,Chennai,Velachery,Apartment,1523,3,16,Unfurnished,Standard,11870000,7794,₹1Cr–₹2Cr
+HP1008,Bengaluru,Yelahanka,Apartment,922,2,25,Unfurnished,Basic,4570000,4957,Under ₹50L
+HP1009,Pune,Hadapsar,Builder Floor,859,1,10,Unfurnished,Premium,6180000,7194,₹50L–₹1Cr
+HP1010,Hyderabad,Kompally,Builder Floor,385,1,1,Unfurnished,Premium,2870000,7455,Under ₹50L
+HP1011,Pune,Hinjawadi,Builder Floor,1886,3,23,Semi-furnished,Standard,11440000,6066,₹1Cr–₹2Cr
+HP1012,Hyderabad,LB Nagar,Apartment,1497,3,24,Furnished,Premium,14280000,9539,₹1Cr–₹2Cr
+HP1013,Hyderabad,Kondapur,Builder Floor,1473,2,8,Semi-furnished,Premium,10860000,7373,₹1Cr–₹2Cr
+HP1014,Chennai,OMR,Builder Floor,1556,2,13,Furnished,Basic,13600000,8740,₹1Cr–₹2Cr
+HP1015,Bengaluru,HSR Layout,Apartment,1392,3,22,Semi-furnished,Standard,11420000,8204,₹1Cr–₹2Cr
+HP1016,Delhi NCR,Gurugram Sector 56,Apartment,1047,2,13,Semi-furnished,Standard,8020000,7660,₹50L–₹1Cr
+HP1017,Pune,Hadapsar,Apartment,1081,3,12,Semi-furnished,Standard,8170000,7558,₹50L–₹1Cr
+HP1018,Mumbai,Mira Road,Apartment,970,2,23,Unfurnished,Basic,8250000,8505,₹50L–₹1Cr
+HP1019,Delhi NCR,Dwarka,Apartment,2257,5,21,Unfurnished,Premium,20460000,9065,Above ₹2Cr
+HP1020,Hyderabad,Kondapur,Apartment,1383,3,13,Semi-furnished,Standard,10840000,7838,₹1Cr–₹2Cr
+HP1021,Chennai,Porur,Apartment,955,2,4,Semi-furnished,Standard,6920000,7246,₹50L–₹1Cr
+HP1022,Pune,Hadapsar,Apartment,1346,3,11,Semi-furnished,Standard,9270000,6887,₹50L–₹1Cr
+HP1023,Chennai,Tambaram,Apartment,725,2,17,Unfurnished,Standard,4310000,5945,Under ₹50L
+HP1024,Hyderabad,Kondapur,Apartment,1782,4,7,Furnished,Standard,15360000,8620,₹1Cr–₹2Cr
+HP1025,Pune,Hadapsar,Builder Floor,872,2,13,Unfurnished,Premium,7620000,8739,₹50L–₹1Cr
+HP1026,Bengaluru,Sarjapur,Apartment,1360,3,17,Furnished,Standard,12370000,9096,₹1Cr–₹2Cr
+HP1027,Chennai,Porur,Apartment,1598,3,2,Furnished,Standard,11560000,7234,₹1Cr–₹2Cr
+HP1028,Bengaluru,Sarjapur,Apartment,1312,2,14,Furnished,Standard,9920000,7561,₹50L–₹1Cr
+HP1029,Pune,Hadapsar,Builder Floor,1190,2,19,Semi-furnished,Standard,8210000,6899,₹50L–₹1Cr
+HP1030,Bengaluru,Electronic City,Villa,1155,2,5,Unfurnished,Standard,8810000,7628,₹50L–₹1Cr
+HP1031,Hyderabad,Kondapur,Apartment,1126,3,14,Semi-furnished,Basic,6820000,6057,₹50L–₹1Cr
+HP1032,Pune,Hadapsar,Apartment,908,3,18,Semi-furnished,Basic,6500000,7159,₹50L–₹1Cr
+HP1033,Hyderabad,Kondapur,Apartment,961,2,1,Semi-furnished,Standard,6450000,6712,₹50L–₹1Cr
+HP1034,Chennai,Velachery,Apartment,1771,4,16,Unfurnished,Premium,16480000,9305,₹1Cr–₹2Cr
+HP1035,Bengaluru,Electronic City,Builder Floor,1104,2,6,Unfurnished,Standard,8270000,7491,₹50L–₹1Cr
+HP1036,Pune,Hadapsar,Apartment,820,2,10,Unfurnished,Standard,5910000,7207,₹50L–₹1Cr
+HP1037,Bengaluru,Electronic City,Villa,933,2,16,Semi-furnished,Standard,7290000,7814,₹50L–₹1Cr
+HP1038,Bengaluru,Yelahanka,Apartment,1612,4,0,Semi-furnished,Premium,16480000,10223,₹1Cr–₹2Cr
+HP1039,Hyderabad,LB Nagar,Apartment,1434,3,0,Furnished,Standard,12190000,8501,₹1Cr–₹2Cr
+HP1040,Delhi NCR,Greater Noida,Builder Floor,1385,3,11,Semi-furnished,Basic,8390000,6058,₹50L–₹1Cr
+HP1041,Delhi NCR,Greater Noida,Apartment,1042,2,24,Semi-furnished,Standard,7230000,6939,₹50L–₹1Cr
+HP1042,Pune,Hinjawadi,Builder Floor,1391,3,0,Unfurnished,Standard,7300000,5248,₹50L–₹1Cr
+HP1043,Pune,Kharadi,Apartment,880,1,20,Semi-furnished,Standard,6230000,7080,₹50L–₹1Cr
+HP1044,Pune,Wakad,Builder Floor,1041,2,1,Unfurnished,Standard,7370000,7080,₹50L–₹1Cr
+HP1045,Delhi NCR,Greater Noida,Apartment,1557,4,12,Unfurnished,Basic,10310000,6622,₹1Cr–₹2Cr
+HP1046,Bengaluru,Yelahanka,Apartment,1517,3,11,Unfurnished,Standard,11130000,7337,₹1Cr–₹2Cr
+HP1047,Delhi NCR,Noida Sector 62,Builder Floor,738,3,12,Unfurnished,Standard,6960000,9431,₹50L–₹1Cr
+HP1048,Mumbai,Andheri,Apartment,791,2,2,Unfurnished,Standard,11960000,15120,₹1Cr–₹2Cr
+HP1049,Mumbai,Borivali,Apartment,1196,2,19,Semi-furnished,Basic,15630000,13069,₹1Cr–₹2Cr
+HP1050,Bengaluru,HSR Layout,Builder Floor,1875,4,7,Unfurnished,Standard,18720000,9984,₹1Cr–₹2Cr
+HP1051,Pune,Kharadi,Apartment,350,1,20,Unfurnished,Standard,2570000,7343,Under ₹50L
+HP1052,Delhi NCR,Dwarka,Builder Floor,1267,2,17,Unfurnished,Basic,9890000,7806,₹50L–₹1Cr
+HP1053,Bengaluru,HSR Layout,Apartment,572,2,14,Semi-furnished,Standard,6020000,10524,₹50L–₹1Cr
+HP1054,Delhi NCR,Noida Sector 62,Apartment,884,2,8,Semi-furnished,Standard,7700000,8710,₹50L–₹1Cr
+HP1055,Bengaluru,Sarjapur,Apartment,997,2,16,Unfurnished,Standard,8090000,8114,₹50L–₹1Cr
+HP1056,Pune,Wagholi,Apartment,973,2,25,Unfurnished,Premium,6190000,6362,₹50L–₹1Cr
+HP1057,Chennai,Tambaram,Villa,926,3,24,Furnished,Premium,7500000,8099,₹50L–₹1Cr
+HP1058,Delhi NCR,Dwarka,Apartment,1153,2,23,Semi-furnished,Standard,9350000,8109,₹50L–₹1Cr
+HP1059,Hyderabad,LB Nagar,Apartment,925,2,5,Semi-furnished,Basic,5430000,5870,₹50L–₹1Cr
+HP1060,Pune,Wakad,Apartment,536,2,15,Semi-furnished,Standard,4440000,8284,Under ₹50L
+HP1061,Chennai,Porur,Apartment,1478,4,10,Furnished,Basic,9570000,6475,₹50L–₹1Cr
+HP1062,Pune,Wagholi,Apartment,1466,3,25,Furnished,Standard,8600000,5866,₹50L–₹1Cr
+HP1063,Bengaluru,Sarjapur,Builder Floor,1504,3,24,Semi-furnished,Premium,12900000,8577,₹1Cr–₹2Cr
+HP1064,Pune,Hinjawadi,Builder Floor,503,1,22,Semi-furnished,Premium,3720000,7396,Under ₹50L
+HP1065,Bengaluru,Electronic City,Builder Floor,1276,3,4,Unfurnished,Standard,9700000,7602,₹50L–₹1Cr
+HP1066,Chennai,Tambaram,Apartment,1434,2,8,Semi-furnished,Standard,8550000,5962,₹50L–₹1Cr
+HP1067,Bengaluru,HSR Layout,Apartment,717,1,18,Semi-furnished,Basic,6350000,8856,₹50L–₹1Cr
+HP1068,Pune,Wakad,Apartment,1154,2,19,Unfurnished,Standard,9330000,8085,₹50L–₹1Cr
+HP1069,Delhi NCR,Gurugram Sector 56,Builder Floor,1101,2,9,Furnished,Basic,7920000,7193,₹50L–₹1Cr
+HP1070,Bengaluru,Sarjapur,Apartment,1924,4,3,Furnished,Premium,24010000,12479,Above ₹2Cr
+HP1071,Mumbai,Navi Mumbai,Apartment,1958,4,3,Unfurnished,Premium,23540000,12022,Above ₹2Cr
+HP1072,Pune,Hadapsar,Apartment,451,1,17,Furnished,Basic,2760000,6120,Under ₹50L
+HP1073,Hyderabad,Miyapur,Builder Floor,2197,5,11,Unfurnished,Standard,12050000,5485,₹1Cr–₹2Cr
+HP1074,Chennai,Anna Nagar,Builder Floor,766,1,12,Semi-furnished,Standard,8060000,10522,₹50L–₹1Cr
+HP1075,Mumbai,Navi Mumbai,Builder Floor,1562,3,21,Furnished,Premium,29130000,18649,Above ₹2Cr
+HP1076,Bengaluru,Electronic City,Apartment,1558,4,0,Unfurnished,Standard,13280000,8524,₹1Cr–₹2Cr
+HP1077,Hyderabad,Kompally,Villa,732,2,19,Semi-furnished,Basic,5040000,6885,₹50L–₹1Cr
+HP1078,Hyderabad,Kompally,Apartment,1357,2,7,Semi-furnished,Standard,6930000,5107,₹50L–₹1Cr
+HP1079,Pune,Kharadi,Apartment,1105,2,24,Unfurnished,Basic,8340000,7548,₹50L–₹1Cr
+HP1080,Bengaluru,Yelahanka,Apartment,1383,4,24,Semi-furnished,Standard,9240000,6681,₹50L–₹1Cr
+HP1081,Bengaluru,Yelahanka,Apartment,1247,3,13,Unfurnished,Basic,7500000,6014,₹50L–₹1Cr
+HP1082,Chennai,Velachery,Apartment,1652,3,8,Semi-furnished,Standard,13390000,8105,₹1Cr–₹2Cr
+HP1083,Chennai,Tambaram,Apartment,1182,2,6,Unfurnished,Premium,7570000,6404,₹50L–₹1Cr
+HP1084,Mumbai,Navi Mumbai,Apartment,1079,2,4,Unfurnished,Basic,15090000,13985,₹1Cr–₹2Cr
+HP1085,Chennai,Porur,Builder Floor,1610,3,25,Semi-furnished,Standard,7740000,4807,₹50L–₹1Cr
+HP1086,Pune,Hinjawadi,Builder Floor,1394,3,4,Unfurnished,Standard,9030000,6478,₹50L–₹1Cr
+HP1087,Mumbai,Navi Mumbai,Builder Floor,1457,2,11,Semi-furnished,Basic,16290000,11181,₹1Cr–₹2Cr
+HP1088,Mumbai,Mira Road,Apartment,871,1,12,Semi-furnished,Standard,10140000,11642,₹1Cr–₹2Cr
+HP1089,Hyderabad,Kompally,Apartment,711,1,17,Semi-furnished,Standard,4540000,6385,Under ₹50L
+HP1090,Hyderabad,Miyapur,Builder Floor,912,2,21,Unfurnished,Standard,4320000,4737,Under ₹50L
+HP1091,Bengaluru,Whitefield,Apartment,889,2,14,Furnished,Premium,10590000,11912,₹1Cr–₹2Cr
+HP1092,Pune,Hadapsar,Apartment,1480,3,19,Semi-furnished,Standard,10480000,7081,₹1Cr–₹2Cr
+HP1093,Bengaluru,Electronic City,Apartment,1560,3,14,Unfurnished,Standard,10340000,6628,₹1Cr–₹2Cr
+HP1094,Bengaluru,Yelahanka,Builder Floor,1085,3,11,Semi-furnished,Basic,7130000,6571,₹50L–₹1Cr
+HP1095,Hyderabad,LB Nagar,Apartment,1751,4,4,Semi-furnished,Basic,12040000,6876,₹1Cr–₹2Cr
+HP1096,Bengaluru,HSR Layout,Builder Floor,1725,4,5,Semi-furnished,Basic,15710000,9107,₹1Cr–₹2Cr
+HP1097,Delhi NCR,Dwarka,Apartment,1252,2,11,Semi-furnished,Premium,12980000,10367,₹1Cr–₹2Cr
+HP1098,Mumbai,Andheri,Apartment,805,2,1,Semi-furnished,Premium,15850000,19689,₹1Cr–₹2Cr
+HP1099,Mumbai,Thane,Apartment,1812,4,8,Furnished,Premium,29270000,16153,Above ₹2Cr
+HP1100,Delhi NCR,Gurugram Sector 56,Apartment,1124,3,12,Semi-furnished,Basic,12550000,11165,₹1Cr–₹2Cr
+HP1101,Delhi NCR,Dwarka,Apartment,1203,3,12,Furnished,Standard,12650000,10515,₹1Cr–₹2Cr
+HP1102,Bengaluru,Yelahanka,Builder Floor,1007,2,21,Semi-furnished,Premium,7630000,7577,₹50L–₹1Cr
+HP1103,Mumbai,Navi Mumbai,Apartment,776,2,25,Furnished,Standard,10970000,14137,₹1Cr–₹2Cr
+HP1104,Mumbai,Navi Mumbai,Apartment,533,1,18,Furnished,Basic,6270000,11764,₹50L–₹1Cr
+HP1105,Delhi NCR,Dwarka,Builder Floor,1416,4,2,Unfurnished,Premium,13400000,9463,₹1Cr–₹2Cr
+HP1106,Mumbai,Mira Road,Apartment,821,1,10,Unfurnished,Basic,8470000,10317,₹50L–₹1Cr
+HP1107,Delhi NCR,Greater Noida,Apartment,2435,5,18,Semi-furnished,Basic,13460000,5528,₹1Cr–₹2Cr
+HP1108,Bengaluru,Sarjapur,Apartment,694,2,15,Semi-furnished,Premium,7030000,10130,₹50L–₹1Cr
+HP1109,Chennai,OMR,Apartment,622,2,11,Semi-furnished,Standard,4150000,6672,Under ₹50L
+HP1110,Delhi NCR,Noida Sector 62,Apartment,1364,2,11,Semi-furnished,Standard,12070000,8849,₹1Cr–₹2Cr
+HP1111,Delhi NCR,Greater Noida,Builder Floor,1792,4,10,Furnished,Standard,13140000,7333,₹1Cr–₹2Cr
+HP1112,Bengaluru,HSR Layout,Apartment,1177,2,15,Semi-furnished,Premium,18840000,16007,₹1Cr–₹2Cr
+HP1113,Pune,Hinjawadi,Builder Floor,1390,2,4,Semi-furnished,Basic,8040000,5784,₹50L–₹1Cr
+HP1114,Chennai,OMR,Apartment,376,1,13,Unfurnished,Standard,1860000,4947,Under ₹50L
+HP1115,Chennai,Velachery,Apartment,865,2,5,Semi-furnished,Standard,5670000,6555,₹50L–₹1Cr
+HP1116,Delhi NCR,Greater Noida,Builder Floor,699,1,17,Unfurnished,Basic,4550000,6509,Under ₹50L
+HP1117,Delhi NCR,Dwarka,Apartment,354,2,22,Semi-furnished,Standard,3530000,9972,Under ₹50L
+HP1118,Mumbai,Mira Road,Apartment,1199,2,13,Semi-furnished,Standard,13400000,11176,₹1Cr–₹2Cr
+HP1119,Bengaluru,Yelahanka,Apartment,350,1,10,Semi-furnished,Basic,2920000,8343,Under ₹50L
+HP1120,Mumbai,Mira Road,Villa,595,1,24,Semi-furnished,Standard,8640000,14521,₹50L–₹1Cr
+HP1121,Pune,Wagholi,Villa,924,2,17,Unfurnished,Standard,6490000,7024,₹50L–₹1Cr
+HP1122,Delhi NCR,Noida Sector 62,Apartment,801,1,11,Unfurnished,Standard,6740000,8414,₹50L–₹1Cr
+HP1123,Mumbai,Mira Road,Builder Floor,1316,2,0,Unfurnished,Standard,16180000,12295,₹1Cr–₹2Cr
+HP1124,Delhi NCR,Dwarka,Apartment,1278,3,0,Furnished,Premium,17070000,13357,₹1Cr–₹2Cr
+HP1125,Bengaluru,Electronic City,Apartment,1525,4,5,Furnished,Standard,14120000,9259,₹1Cr–₹2Cr
+HP1126,Hyderabad,Kondapur,Builder Floor,1466,3,6,Unfurnished,Standard,10160000,6930,₹1Cr–₹2Cr
+HP1127,Hyderabad,Gachibowli,Apartment,1629,3,18,Unfurnished,Standard,12730000,7815,₹1Cr–₹2Cr
+HP1128,Pune,Hinjawadi,Apartment,1149,3,13,Semi-furnished,Standard,9460000,8233,₹50L–₹1Cr
+HP1129,Pune,Hinjawadi,Builder Floor,1277,3,25,Semi-furnished,Basic,7200000,5638,₹50L–₹1Cr
+HP1130,Chennai,OMR,Apartment,1365,2,14,Unfurnished,Standard,9860000,7223,₹50L–₹1Cr
+HP1131,Chennai,Velachery,Builder Floor,1209,2,23,Unfurnished,Basic,7780000,6435,₹50L–₹1Cr
+HP1132,Hyderabad,Gachibowli,Apartment,983,2,14,Semi-furnished,Standard,8850000,9003,₹50L–₹1Cr
+HP1133,Delhi NCR,Dwarka,Apartment,1010,3,9,Unfurnished,Premium,10090000,9990,₹1Cr–₹2Cr
+HP1134,Pune,Wagholi,Apartment,807,3,18,Unfurnished,Standard,5410000,6704,₹50L–₹1Cr
+HP1135,Chennai,OMR,Villa,1327,3,11,Unfurnished,Standard,11350000,8553,₹1Cr–₹2Cr
+HP1136,Bengaluru,Whitefield,Apartment,1111,2,7,Semi-furnished,Standard,11470000,10324,₹1Cr–₹2Cr
+HP1137,Hyderabad,Gachibowli,Apartment,871,1,12,Semi-furnished,Standard,7050000,8094,₹50L–₹1Cr
+HP1138,Bengaluru,Whitefield,Builder Floor,872,2,17,Unfurnished,Standard,7810000,8956,₹50L–₹1Cr
+HP1139,Delhi NCR,Gurugram Sector 56,Villa,642,1,9,Semi-furnished,Standard,7810000,12165,₹50L–₹1Cr
+HP1140,Pune,Wagholi,Builder Floor,1561,4,18,Semi-furnished,Standard,9390000,6015,₹50L–₹1Cr
+HP1141,Bengaluru,Yelahanka,Apartment,1183,3,25,Semi-furnished,Basic,10220000,8639,₹1Cr–₹2Cr
+HP1142,Mumbai,Andheri,Apartment,788,2,10,Furnished,Standard,12050000,15292,₹1Cr–₹2Cr
+HP1143,Mumbai,Thane,Apartment,1490,3,7,Unfurnished,Standard,22440000,15060,Above ₹2Cr
+HP1144,Mumbai,Borivali,Builder Floor,915,2,10,Furnished,Standard,12230000,13366,₹1Cr–₹2Cr
+HP1145,Bengaluru,Whitefield,Builder Floor,559,1,21,Semi-furnished,Premium,5630000,10072,₹50L–₹1Cr
+HP1146,Bengaluru,Yelahanka,Builder Floor,1579,3,4,Semi-furnished,Premium,18310000,11596,₹1Cr–₹2Cr
+HP1147,Pune,Kharadi,Apartment,924,3,25,Semi-furnished,Standard,6950000,7522,₹50L–₹1Cr
+HP1148,Mumbai,Mira Road,Apartment,978,2,10,Unfurnished,Basic,9580000,9796,₹50L–₹1Cr
+HP1149,Hyderabad,Kondapur,Apartment,1167,3,21,Unfurnished,Standard,8210000,7035,₹50L–₹1Cr
+HP1150,Chennai,Tambaram,Apartment,1630,2,20,Furnished,Premium,10520000,6454,₹1Cr–₹2Cr
+HP1151,Delhi NCR,Gurugram Sector 56,Apartment,1158,3,20,Semi-furnished,Premium,13860000,11969,₹1Cr–₹2Cr
+HP1152,Mumbai,Andheri,Apartment,646,2,23,Semi-furnished,Premium,10680000,16533,₹1Cr–₹2Cr
+HP1153,Delhi NCR,Greater Noida,Builder Floor,1378,3,4,Semi-furnished,Basic,10250000,7438,₹1Cr–₹2Cr
+HP1154,Delhi NCR,Faridabad,Builder Floor,946,2,15,Unfurnished,Standard,5230000,5529,₹50L–₹1Cr
+HP1155,Hyderabad,Kompally,Builder Floor,1943,4,2,Unfurnished,Premium,10540000,5425,₹1Cr–₹2Cr
+HP1156,Delhi NCR,Gurugram Sector 56,Builder Floor,1150,2,7,Semi-furnished,Standard,11410000,9922,₹1Cr–₹2Cr
+HP1157,Delhi NCR,Faridabad,Builder Floor,350,1,1,Semi-furnished,Standard,2170000,6200,Under ₹50L
+HP1158,Delhi NCR,Noida Sector 62,Builder Floor,1300,2,17,Semi-furnished,Standard,13250000,10192,₹1Cr–₹2Cr
+HP1159,Bengaluru,Whitefield,Apartment,1967,4,15,Semi-furnished,Standard,15270000,7763,₹1Cr–₹2Cr
+HP1160,Mumbai,Andheri,Apartment,1812,4,19,Semi-furnished,Standard,25720000,14194,Above ₹2Cr
+HP1161,Delhi NCR,Dwarka,Apartment,1919,5,4,Furnished,Basic,19520000,10172,₹1Cr–₹2Cr
+HP1162,Pune,Hinjawadi,Apartment,722,1,8,Unfurnished,Premium,4850000,6717,Under ₹50L
+HP1163,Mumbai,Andheri,Apartment,1533,3,17,Semi-furnished,Premium,23070000,15049,Above ₹2Cr
+HP1164,Delhi NCR,Faridabad,Builder Floor,847,1,21,Semi-furnished,Premium,7930000,9362,₹50L–₹1Cr
+HP1165,Delhi NCR,Faridabad,Builder Floor,1244,3,23,Unfurnished,Standard,6810000,5474,₹50L–₹1Cr
+HP1166,Mumbai,Navi Mumbai,Villa,615,1,1,Unfurnished,Basic,9140000,14862,₹50L–₹1Cr
+HP1167,Mumbai,Andheri,Villa,879,2,10,Unfurnished,Standard,16350000,18601,₹1Cr–₹2Cr
+HP1168,Hyderabad,Gachibowli,Builder Floor,866,2,0,Unfurnished,Premium,9130000,10543,₹50L–₹1Cr
+HP1169,Mumbai,Borivali,Apartment,1527,3,21,Semi-furnished,Standard,21130000,13838,Above ₹2Cr
+HP1170,Delhi NCR,Noida Sector 62,Builder Floor,1486,4,3,Unfurnished,Premium,13290000,8943,₹1Cr–₹2Cr
+HP1171,Bengaluru,Yelahanka,Builder Floor,1266,2,21,Semi-furnished,Standard,8620000,6809,₹50L–₹1Cr
+HP1172,Pune,Wagholi,Builder Floor,583,1,4,Unfurnished,Standard,3640000,6244,Under ₹50L
+HP1173,Bengaluru,Yelahanka,Apartment,1019,2,0,Unfurnished,Premium,9770000,9588,₹50L–₹1Cr
+HP1174,Mumbai,Navi Mumbai,Apartment,837,2,22,Unfurnished,Standard,8810000,10526,₹50L–₹1Cr
+HP1175,Hyderabad,LB Nagar,Villa,1515,3,11,Unfurnished,Premium,17030000,11241,₹1Cr–₹2Cr
+HP1176,Mumbai,Borivali,Apartment,1645,4,11,Furnished,Standard,22830000,13878,Above ₹2Cr
+HP1177,Hyderabad,Miyapur,Apartment,1594,3,16,Unfurnished,Basic,8540000,5358,₹50L–₹1Cr
+HP1178,Bengaluru,Sarjapur,Apartment,833,1,7,Unfurnished,Basic,5640000,6771,₹50L–₹1Cr
+HP1179,Delhi NCR,Greater Noida,Apartment,350,1,17,Unfurnished,Premium,2210000,6314,Under ₹50L
+HP1180,Delhi NCR,Dwarka,Apartment,408,2,11,Semi-furnished,Standard,3380000,8284,Under ₹50L
+HP1181,Mumbai,Mira Road,Villa,1747,4,7,Semi-furnished,Standard,23030000,13183,Above ₹2Cr
+HP1182,Delhi NCR,Faridabad,Builder Floor,981,1,10,Semi-furnished,Standard,6730000,6860,₹50L–₹1Cr
+HP1183,Delhi NCR,Noida Sector 62,Builder Floor,835,2,0,Semi-furnished,Standard,7080000,8479,₹50L–₹1Cr
+HP1184,Delhi NCR,Noida Sector 62,Apartment,1840,4,7,Semi-furnished,Premium,21180000,11511,Above ₹2Cr
+HP1185,Delhi NCR,Faridabad,Apartment,1681,5,15,Semi-furnished,Premium,12290000,7311,₹1Cr–₹2Cr
+HP1186,Mumbai,Navi Mumbai,Apartment,1160,3,3,Furnished,Basic,15300000,13190,₹1Cr–₹2Cr
+HP1187,Bengaluru,HSR Layout,Apartment,1027,2,3,Semi-furnished,Standard,11140000,10847,₹1Cr–₹2Cr
+HP1188,Chennai,Tambaram,Apartment,1095,3,17,Unfurnished,Standard,6920000,6320,₹50L–₹1Cr
+HP1189,Delhi NCR,Faridabad,Builder Floor,1245,2,11,Semi-furnished,Standard,9160000,7357,₹50L–₹1Cr
+HP1190,Pune,Wagholi,Villa,1822,4,3,Furnished,Standard,16410000,9007,₹1Cr–₹2Cr
+HP1191,Hyderabad,Gachibowli,Apartment,1327,4,19,Semi-furnished,Premium,10380000,7822,₹1Cr–₹2Cr
+HP1192,Bengaluru,Electronic City,Apartment,1455,3,20,Furnished,Basic,9260000,6364,₹50L–₹1Cr
+HP1193,Mumbai,Mira Road,Apartment,1641,2,0,Furnished,Standard,19990000,12182,₹1Cr–₹2Cr
+HP1194,Chennai,Porur,Apartment,659,1,5,Unfurnished,Standard,5280000,8012,₹50L–₹1Cr
+HP1195,Mumbai,Navi Mumbai,Apartment,1467,4,9,Semi-furnished,Basic,20370000,13885,Above ₹2Cr
+HP1196,Delhi NCR,Noida Sector 62,Apartment,1026,2,19,Semi-furnished,Premium,9040000,8811,₹50L–₹1Cr
+HP1197,Bengaluru,Electronic City,Apartment,350,1,1,Semi-furnished,Premium,3040000,8686,Under ₹50L
+HP1198,Pune,Kharadi,Apartment,350,1,20,Semi-furnished,Basic,2550000,7286,Under ₹50L
+HP1199,Bengaluru,Electronic City,Builder Floor,722,1,8,Furnished,Basic,5000000,6925,Under ₹50L
+HP1200,Pune,Hadapsar,Apartment,1373,3,3,Semi-furnished,Premium,13070000,9519,₹1Cr–₹2Cr

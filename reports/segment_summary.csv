@@ -1,0 +1,10 @@
+property_type,furnishing,listings,median_price_inr,median_price_per_sqft,median_area_sqft
+Villa,Furnished,13,14730000.0,11109.0,1198.0
+Villa,Unfurnished,22,10755000.0,10211.0,1198.0
+Builder Floor,Furnished,59,11840000.0,10097.0,1176.0
+Villa,Semi-furnished,40,9780000.0,10010.0,1036.0
+Apartment,Furnished,147,10650000.0,9259.0,1188.0
+Apartment,Semi-furnished,352,9280000.0,8306.0,1118.0
+Builder Floor,Semi-furnished,160,9410000.0,8060.0,1188.0
+Apartment,Unfurnished,286,8990000.0,7832.0,1150.0
+Builder Floor,Unfurnished,121,8740000.0,7812.0,1195.0

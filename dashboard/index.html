@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f2">
+  <meta name="description" content="Explore a synthetic housing listings dataset by city, locality, price and property type.">
+  <title>Habitat | Housing Market Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="brand-icon">H</span><span>habitat<small>MARKET INTELLIGENCE</small></span></a>
+    <div class="workspace-label">WORKSPACE</div>
+    <a class="side-link active" href="#overview"><span>◫</span> Overview</a>
+    <a class="side-link" href="#benchmarks"><span>▦</span> City benchmarks</a>
+    <a class="side-link" href="#listings"><span>⌕</span> Listings explorer</a>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="mobile-brand"><span class="brand-icon">H</span> habitat</div><div class="top-copy"><span class="eyebrow">MARKET INTELLIGENCE / INDIA</span><h1>Housing overview</h1><p>Understand asking prices across cities, localities and property segments.</p></div><div class="top-actions"><button class="reset-btn" id="resetFilters">↻ <span>Reset filters</span></button></div></header>
+    <section class="filter-row" aria-label="Dashboard filters"><label class="filter"><span>City</span><select id="cityFilter"><option value="">All cities</option></select></label><label class="filter"><span>Property type</span><select id="typeFilter"><option value="">All types</option></select></label><label class="filter"><span>Furnishing</span><select id="furnishFilter"><option value="">All furnishing</option></select></label><label class="filter"><span>Price band</span><select id="bandFilter"><option value="">All price bands</option></select></label><span class="result-count" id="resultCount">1,200 listings</span></section>
+    <section class="kpi-grid" id="kpis"></section>
+    <section class="insight-row"><div class="insight-mark">✳</div><div><span class="eyebrow">KEY TAKEAWAY</span><p id="insightText"></p></div><span class="insight-scope" id="scopeLabel"></span></section>
+    <section class="chart-grid"><article class="card chart-card"><div class="card-head"><div><span class="eyebrow">CITY COMPARISON</span><h2>Median asking price</h2><p>Typical listing price by city</p></div><span class="unit-label">₹ INR</span></div><div id="cityChart" class="chart"></div></article><article class="card chart-card"><div class="card-head"><div><span class="eyebrow">AFFORDABILITY</span><h2>Price band mix</h2><p>Share of listings by asking price</p></div><span class="unit-label">Share</span></div><div id="bandChart" class="chart"></div></article></section>
+    <section class="chart-grid lower-grid"><article class="card chart-card"><div class="card-head"><div><span class="eyebrow">UNIT ECONOMICS</span><h2>Price per square foot</h2><p>Median asking price per sq ft by city</p></div><span class="unit-label">₹ / sq ft</span></div><div id="rateChart" class="chart"></div></article><article class="card chart-card"><div class="card-head"><div><span class="eyebrow">PROPERTY MIX</span><h2>Listings by property type</h2><p>Distribution in the current selection</p></div><span class="unit-label">Listings</span></div><div id="typeChart" class="chart"></div></article></section>
+    <section class="card table-card" id="benchmarks"><div class="card-head table-head"><div><span class="eyebrow">LOCALITY BENCHMARKS</span><h2>Compare neighbourhoods</h2><p>Medians help limit the effect of unusually high asking prices.</p></div><label class="table-search"><span>⌕</span><input id="localitySearch" type="search" placeholder="Find a locality"></label></div><div class="table-wrap"><table><thead><tr><th>LOCALITY</th><th>CITY</th><th>LISTINGS</th><th>MEDIAN PRICE</th><th>MEDIAN ₹ / SQ FT</th><th>MEDIAN AREA</th></tr></thead><tbody id="localityRows"></tbody></table></div><div class="table-foot">Groups with fewer than 30 listings are marked as small samples.</div></section>
+    <section class="card table-card" id="listings"><div class="card-head table-head"><div><span class="eyebrow">LISTINGS EXPLORER</span><h2>Browse the sample</h2><p>Search individual listings in the synthetic dataset.</p></div><label class="table-search"><span>⌕</span><input id="listingSearch" type="search" placeholder="Search listing, city or locality"></label></div><div class="table-wrap"><table><thead><tr><th>LISTING ID</th><th>LOCATION</th><th>PROPERTY</th><th>AREA</th><th>BEDROOMS</th><th>ASKING PRICE</th><th>PRICE / SQ FT</th></tr></thead><tbody id="listingRows"></tbody></table></div><div class="table-foot" id="listingFoot"></div></section>
+    <footer><span>HABITAT · HOUSING MARKET ANALYSIS</span></footer>
+  </main>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

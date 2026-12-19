@@ -1,0 +1,31 @@
+city,locality,listings,median_price_inr,median_price_per_sqft,median_area_sqft,small_sample
+Mumbai,Andheri,30,18320000.0,17252.0,1068.0,False
+Mumbai,Navi Mumbai,41,15390000.0,13985.0,1178.0,False
+Mumbai,Borivali,33,17710000.0,13889.0,1356.0,False
+Mumbai,Thane,37,14190000.0,13815.0,1146.0,False
+Mumbai,Mira Road,38,11145000.0,12073.0,974.0,False
+Bengaluru,HSR Layout,52,10325000.0,10466.0,1045.0,False
+Delhi NCR,Gurugram Sector 56,57,11190000.0,9914.0,1113.0,False
+Bengaluru,Whitefield,36,11350000.0,9814.0,1132.0,False
+Delhi NCR,Noida Sector 62,55,9810000.0,9456.0,1060.0,False
+Delhi NCR,Dwarka,62,9970000.0,9424.0,1119.0,False
+Pune,Kharadi,35,10410000.0,8910.0,1136.0,False
+Chennai,Anna Nagar,30,9050000.0,8794.0,956.0,False
+Bengaluru,Sarjapur,41,10240000.0,8405.0,1135.0,False
+Hyderabad,Gachibowli,34,9425000.0,8124.0,1137.0,False
+Pune,Wakad,29,7600000.0,8115.0,1004.0,True
+Bengaluru,Electronic City,55,8590000.0,7998.0,1110.0,False
+Hyderabad,Kondapur,37,8240000.0,7742.0,1209.0,False
+Chennai,Velachery,28,9400000.0,7716.0,1222.0,True
+Bengaluru,Yelahanka,67,7930000.0,7577.0,1134.0,False
+Pune,Hadapsar,33,8210000.0,7490.0,1174.0,False
+Delhi NCR,Faridabad,43,8230000.0,7311.0,1149.0,False
+Chennai,OMR,30,7735000.0,7267.0,1194.0,False
+Delhi NCR,Greater Noida,60,9210000.0,7233.0,1284.0,False
+Hyderabad,LB Nagar,42,8740000.0,7058.0,1254.0,False
+Chennai,Porur,21,7990000.0,7048.0,1272.0,True
+Pune,Hinjawadi,43,8690000.0,6703.0,1255.0,False
+Pune,Wagholi,34,7610000.0,6469.0,1170.0,False
+Hyderabad,Miyapur,32,6655000.0,6460.0,1199.0,False
+Hyderabad,Kompally,42,7055000.0,6132.0,1147.0,False
+Chennai,Tambaram,23,7500000.0,6013.0,1225.0,True
