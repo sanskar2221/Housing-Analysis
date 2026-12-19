@@ -22,3 +22,14 @@ CREATE TABLE IF NOT EXISTS city_mart (
   median_price_per_sqft DECIMAL(14,2),
   median_area_sqft DECIMAL(12,2)
 );
+
+CREATE TABLE IF NOT EXISTS locality_mart (
+  city VARCHAR(100) NOT NULL,
+  locality VARCHAR(150) NOT NULL,
+  listing_count INT NOT NULL,
+  median_price_inr DECIMAL(16,2),
+  median_price_per_sqft DECIMAL(14,2),
+  median_area_sqft DECIMAL(12,2),
+  sample_flag VARCHAR(30) NOT NULL,
+  PRIMARY KEY (city, locality)
+);

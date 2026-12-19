@@ -1,0 +1,31 @@
+city,locality,listing_count,median_price_inr,median_price_per_sqft,median_area_sqft,sample_flag
+Bengaluru,Electronic City,55,8590000.0,7998.14,1110.0,OK
+Bengaluru,HSR Layout,52,10325000.0,10466.205000000002,1045.0,OK
+Bengaluru,Sarjapur,41,10240000.0,8404.51,1135.0,OK
+Bengaluru,Whitefield,36,11350000.0,9813.529999999999,1132.0,OK
+Bengaluru,Yelahanka,67,7930000.0,7576.96,1134.0,OK
+Chennai,Anna Nagar,30,9050000.0,8794.325,955.5,OK
+Chennai,OMR,30,7735000.0,7266.905,1194.0,OK
+Chennai,Porur,21,7990000.0,7047.97,1272.0,Small sample
+Chennai,Tambaram,23,7500000.0,6013.31,1225.0,Small sample
+Chennai,Velachery,28,9400000.0,7716.514999999999,1222.0,Small sample
+Delhi NCR,Dwarka,62,9970000.0,9423.814999999999,1119.0,OK
+Delhi NCR,Faridabad,43,8230000.0,7311.12,1149.0,OK
+Delhi NCR,Greater Noida,60,9210000.0,7232.6900000000005,1283.5,OK
+Delhi NCR,Gurugram Sector 56,57,11190000.0,9914.29,1113.0,OK
+Delhi NCR,Noida Sector 62,55,9810000.0,9455.88,1060.0,OK
+Hyderabad,Gachibowli,34,9425000.0,8124.04,1137.0,OK
+Hyderabad,Kompally,42,7055000.0,6131.23,1147.0,OK
+Hyderabad,Kondapur,37,8240000.0,7742.4,1209.0,OK
+Hyderabad,LB Nagar,42,8740000.0,7058.575,1254.0,OK
+Hyderabad,Miyapur,32,6655000.0,6460.2,1199.0,OK
+Mumbai,Andheri,30,18320000.0,17251.055,1067.5,OK
+Mumbai,Borivali,33,17710000.0,13888.89,1356.0,OK
+Mumbai,Mira Road,38,11145000.0,12072.974999999999,974.0,OK
+Mumbai,Navi Mumbai,41,15390000.0,13985.17,1178.0,OK
+Mumbai,Thane,37,14190000.0,13815.41,1146.0,OK
+Pune,Hadapsar,33,8210000.0,7489.68,1174.0,OK
+Pune,Hinjawadi,43,8690000.0,6702.51,1255.0,OK
+Pune,Kharadi,35,10410000.0,8909.8,1136.0,OK
+Pune,Wagholi,34,7610000.0,6468.8,1170.5,OK
+Pune,Wakad,29,7600000.0,8115.11,1004.0,Small sample
